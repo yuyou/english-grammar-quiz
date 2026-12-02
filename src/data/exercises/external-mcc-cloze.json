@@ -1,0 +1,3252 @@
+[
+  {
+    "id": "ext-mcc-001",
+    "title": "Cloze: articles",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "articles"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Alice, have you ever seen the latest film Heidi? - Wow, it's such ___ moving film.",
+    "options": [
+      "a",
+      "the",
+      "an"
+    ],
+    "correct_answers": [
+      "a"
+    ],
+    "explanation": "The source dataset's answer is \"a\" (topic: articles). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-002",
+    "title": "Cloze: comparisons",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "comparison"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Although you are ___ no more a kid, you still need to be taken good care of. - I see.",
+    "options": [
+      "no longer",
+      "any more"
+    ],
+    "correct_answers": [
+      "no longer"
+    ],
+    "explanation": "The source dataset's answer is \"no longer\" (topic: comparisons). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-003",
+    "title": "Cloze: conditionals",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "conditionals"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Am I running late? - You ___ in time if you hurry.",
+    "options": [
+      "will be",
+      "are",
+      "must be",
+      "won't be"
+    ],
+    "correct_answers": [
+      "will be"
+    ],
+    "explanation": "The source dataset's answer is \"will be\" (topic: conditionals). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-004",
+    "title": "Cloze: future simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_future"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- A bookbar is being built near our school. - Yes. It is said that the bar ___ soon.",
+    "options": [
+      "will open",
+      "has opened",
+      "would open",
+      "opened"
+    ],
+    "correct_answers": [
+      "will open"
+    ],
+    "explanation": "The source dataset's answer is \"will open\" (topic: future simple). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-005",
+    "title": "Cloze: modals",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "modals"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Alice, Kate called you just now when you were out. - Did she say when ___ me again, Dad?",
+    "options": [
+      "she would call",
+      "will she call"
+    ],
+    "correct_answers": [
+      "she would call"
+    ],
+    "explanation": "The source dataset's answer is \"she would call\" (topic: modals). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-006",
+    "title": "Cloze: non finites",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "gerunds_infinitives"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- A latest English newspaper, please! - Only one copy left. Would you like ___ , please?",
+    "options": [
+      "to have it",
+      "having it"
+    ],
+    "correct_answers": [
+      "to have it"
+    ],
+    "explanation": "The source dataset's answer is \"to have it\" (topic: non finites). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-007",
+    "title": "Cloze: passive",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "passive"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- A computer is very popular and helpful . - I think so. It ___ in many different fields.",
+    "options": [
+      "is used",
+      "was used",
+      "used",
+      "will use"
+    ],
+    "correct_answers": [
+      "is used"
+    ],
+    "explanation": "The source dataset's answer is \"is used\" (topic: passive). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-008",
+    "title": "Cloze: past continuous",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_past"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Anna said she saw you in the restaurant yesterday. - Yes. I ___ lunch with my family then.",
+    "options": [
+      "was having",
+      "had",
+      "am having",
+      "will have"
+    ],
+    "correct_answers": [
+      "was having"
+    ],
+    "explanation": "The source dataset's answer is \"was having\" (topic: past continuous). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-009",
+    "title": "Cloze: past perfect",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Alice came back home the day before yesterday. - Really? Where ___ ?",
+    "options": [
+      "had she been",
+      "has she been"
+    ],
+    "correct_answers": [
+      "had she been"
+    ],
+    "explanation": "The source dataset's answer is \"had she been\" (topic: past perfect). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-010",
+    "title": "Cloze: past simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_past"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- A car accident ___ him last night. - I'm sorry to hear that.",
+    "options": [
+      "happened to",
+      "is happened with",
+      "was happened to"
+    ],
+    "correct_answers": [
+      "happened to"
+    ],
+    "explanation": "The source dataset's answer is \"happened to\" (topic: past simple). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-011",
+    "title": "Cloze: personal pronouns",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "pronouns"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- A can of cola, please! - Only one left. Would you like to have ___ , Sir?",
+    "options": [
+      "it",
+      "its"
+    ],
+    "correct_answers": [
+      "it"
+    ],
+    "explanation": "The source dataset's answer is \"it\" (topic: personal pronouns). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-012",
+    "title": "Cloze: possessives",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "possessives"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Alice, are these your pencils? - Oh, no. They're not ___ .",
+    "options": [
+      "mine",
+      "I",
+      "me",
+      "my"
+    ],
+    "correct_answers": [
+      "mine"
+    ],
+    "explanation": "The source dataset's answer is \"mine\" (topic: possessives). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-013",
+    "title": "Cloze: prepositions",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "prepositions"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Ann, my Jacket is Size L. What ___ yours? - Size M.",
+    "options": [
+      "about",
+      "for",
+      "of",
+      "at"
+    ],
+    "correct_answers": [
+      "about"
+    ],
+    "explanation": "The source dataset's answer is \"about\" (topic: prepositions). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-014",
+    "title": "Cloze: present continuous",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_present"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Alice, be quiet, please. I ___ on the phone. - Oh, sorry.",
+    "options": [
+      "am talking",
+      "talk",
+      "talks"
+    ],
+    "correct_answers": [
+      "am talking"
+    ],
+    "explanation": "The source dataset's answer is \"am talking\" (topic: present continuous). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-015",
+    "title": "Cloze: present perfect",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- A number of visitors ___ to Suzhou many times every year because of its beauty. - That's quite right.",
+    "options": [
+      "have been to",
+      "has been to"
+    ],
+    "correct_answers": [
+      "have been to"
+    ],
+    "explanation": "The source dataset's answer is \"have been to\" (topic: present perfect). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-016",
+    "title": "Cloze: present simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_present"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Allan and Cindy's favorite subject ___ P. E. - But I like English best.",
+    "options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "correct_answers": [
+      "is"
+    ],
+    "explanation": "The source dataset's answer is \"is\" (topic: present simple). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-017",
+    "title": "Cloze: quantifiers",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "determiners_quantifiers"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Although there are ___ new words, the story is so difficult that I can't understand it. - Me neither.",
+    "options": [
+      "few",
+      "little"
+    ],
+    "correct_answers": [
+      "few"
+    ],
+    "explanation": "The source dataset's answer is \"few\" (topic: quantifiers). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-018",
+    "title": "Cloze: relatives",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "relative_clauses"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- A Spring Morning is my favorite poem ___ has beautiful words. - I'm fond of it, too.",
+    "options": [
+      "which",
+      "whom",
+      "who"
+    ],
+    "correct_answers": [
+      "which"
+    ],
+    "explanation": "The source dataset's answer is \"which\" (topic: relatives). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-019",
+    "title": "Cloze: wh questions",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "word_order"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- ___ many times a week do you go to the school library, Emma? - Once.",
+    "options": [
+      "How",
+      "Whose"
+    ],
+    "correct_answers": [
+      "How"
+    ],
+    "explanation": "The source dataset's answer is \"How\" (topic: wh questions). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-020",
+    "title": "Cloze: articles",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "articles"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Andy, could you tell me what your uncle is? - Sure. He is ___ policeman.",
+    "options": [
+      "a",
+      "the",
+      "an"
+    ],
+    "correct_answers": [
+      "a"
+    ],
+    "explanation": "The source dataset's answer is \"a\" (topic: articles). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-021",
+    "title": "Cloze: comparisons",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "comparison"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Am I the ___ ? - Yes, you are.",
+    "options": [
+      "tallest",
+      "taller"
+    ],
+    "correct_answers": [
+      "tallest"
+    ],
+    "explanation": "The source dataset's answer is \"tallest\" (topic: comparisons). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-022",
+    "title": "Cloze: conditionals",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "conditionals"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are you going to visit the farm tomorrow? - Yes. But if it ___ , we'll stay at school.",
+    "options": [
+      "rains",
+      "will rain",
+      "rained",
+      "rain"
+    ],
+    "correct_answers": [
+      "rains"
+    ],
+    "explanation": "The source dataset's answer is \"rains\" (topic: conditionals). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-023",
+    "title": "Cloze: future simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_future"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Alice! Give me the newspapers related to the 13th G20 Summit. - OK, Mr. Green. I ___ them for you.",
+    "options": [
+      "will get",
+      "can get",
+      "get"
+    ],
+    "correct_answers": [
+      "will get"
+    ],
+    "explanation": "The source dataset's answer is \"will get\" (topic: future simple). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-024",
+    "title": "Cloze: modals",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "modals"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Alice, when will your father come back from London? - He ___ be back next Monday or Tuesday. I am not sure.",
+    "options": [
+      "might",
+      "should",
+      "must",
+      "need"
+    ],
+    "correct_answers": [
+      "might"
+    ],
+    "explanation": "The source dataset's answer is \"might\" (topic: modals). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-025",
+    "title": "Cloze: non finites",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "gerunds_infinitives"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Alan, how can we get home after the party? - Don't worry. My father offered ___ us up.",
+    "options": [
+      "to pick",
+      "picked",
+      "picking"
+    ],
+    "correct_answers": [
+      "to pick"
+    ],
+    "explanation": "The source dataset's answer is \"to pick\" (topic: non finites). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-026",
+    "title": "Cloze: passive",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "passive"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- A little bird entered through the open window to join us for dinner last night. - Wow, the unexpected guest ___ welcomed.",
+    "options": [
+      "must be",
+      "will be",
+      "won't be"
+    ],
+    "correct_answers": [
+      "must be"
+    ],
+    "explanation": "The source dataset's answer is \"must be\" (topic: passive). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-027",
+    "title": "Cloze: past continuous",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_past"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are you familiar with John Dories ? - Yes. I made his acquaintance when I ___ on a farm several years ago.",
+    "options": [
+      "was working",
+      "have worked",
+      "had worked",
+      "would work"
+    ],
+    "correct_answers": [
+      "was working"
+    ],
+    "explanation": "The source dataset's answer is \"was working\" (topic: past continuous). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-028",
+    "title": "Cloze: past perfect",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Della burst out crying at the news, but I meant no harm. - I'd rather you ___ her about it.",
+    "options": [
+      "hadn't told",
+      "wouldn't tell",
+      "haven't told",
+      "didn't tell"
+    ],
+    "correct_answers": [
+      "hadn't told"
+    ],
+    "explanation": "The source dataset's answer is \"hadn't told\" (topic: past perfect). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-029",
+    "title": "Cloze: past simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_past"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- A new museum ___ in Shenyang in May. - Great! Let's go and visit it this summer.",
+    "options": [
+      "was built",
+      "is built",
+      "will be built",
+      "built"
+    ],
+    "correct_answers": [
+      "was built"
+    ],
+    "explanation": "The source dataset's answer is \"was built\" (topic: past simple). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-030",
+    "title": "Cloze: personal pronouns",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "pronouns"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Alice's book is left here. Do you know which book belongs to ___ ? - Oh, I don't know. You may ask Mike.",
+    "options": [
+      "her",
+      "she",
+      "he",
+      "hers"
+    ],
+    "correct_answers": [
+      "her"
+    ],
+    "explanation": "The source dataset's answer is \"her\" (topic: personal pronouns). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-031",
+    "title": "Cloze: possessives",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "possessives"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Allan, I found a red eraser under your chair. Is it yours? - Oh, yes. It's ___ . Thank you, Mike.",
+    "options": [
+      "mine",
+      "me",
+      "my"
+    ],
+    "correct_answers": [
+      "mine"
+    ],
+    "explanation": "The source dataset's answer is \"mine\" (topic: possessives). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-032",
+    "title": "Cloze: prepositions",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "prepositions"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Anna, my jacket is size L. What ___ yours? - Oh, my jacket is size M.",
+    "options": [
+      "about",
+      "for",
+      "of"
+    ],
+    "correct_answers": [
+      "about"
+    ],
+    "explanation": "The source dataset's answer is \"about\" (topic: prepositions). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-033",
+    "title": "Cloze: present continuous",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_present"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Alice, please don't play the piano. I ___ on the phone. - Oh, sorry, mum.",
+    "options": [
+      "am talking",
+      "talks",
+      "talk",
+      "talked"
+    ],
+    "correct_answers": [
+      "am talking"
+    ],
+    "explanation": "The source dataset's answer is \"am talking\" (topic: present continuous). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-034",
+    "title": "Cloze: present perfect",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Alex, go and clean your bedroom. - I ___ it. It's clean and tidy now.",
+    "options": [
+      "have cleaned",
+      "clean",
+      "will clean",
+      "cleaned"
+    ],
+    "correct_answers": [
+      "have cleaned"
+    ],
+    "explanation": "The source dataset's answer is \"have cleaned\" (topic: present perfect). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-035",
+    "title": "Cloze: present simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_present"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Ann has gone to Australia. - So ___ her parents.",
+    "options": [
+      "have",
+      "had",
+      "has"
+    ],
+    "correct_answers": [
+      "have"
+    ],
+    "explanation": "The source dataset's answer is \"have\" (topic: present simple). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-036",
+    "title": "Cloze: quantifiers",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "determiners_quantifiers"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Andy finished first in the competition! - Really? Sounds ___ to believe.",
+    "options": [
+      "too good",
+      "good enough",
+      "so good",
+      "quite good"
+    ],
+    "correct_answers": [
+      "too good"
+    ],
+    "explanation": "The source dataset's answer is \"too good\" (topic: quantifiers). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-037",
+    "title": "Cloze: relatives",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "relative_clauses"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are you a native of this town? - I was born in New York, but this is ___ I grew up.",
+    "options": [
+      "where",
+      "when",
+      "that"
+    ],
+    "correct_answers": [
+      "where"
+    ],
+    "explanation": "The source dataset's answer is \"where\" (topic: relatives). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-038",
+    "title": "Cloze: wh questions",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "word_order"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- ___ much are the stamps? - Twenty dollars.",
+    "options": [
+      "How",
+      "When"
+    ],
+    "correct_answers": [
+      "How"
+    ],
+    "explanation": "The source dataset's answer is \"How\" (topic: wh questions). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-039",
+    "title": "Cloze: articles",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "articles"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are you ___ little boy in the photo, Tony? - Yes, it's me. This photo was taken when I was only three.",
+    "options": [
+      "the",
+      "an",
+      "a"
+    ],
+    "correct_answers": [
+      "the"
+    ],
+    "explanation": "The source dataset's answer is \"the\" (topic: articles). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-040",
+    "title": "Cloze: comparisons",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "comparison"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are you content with Ang Lee's new film Life of Pi? - Not a little. It couldn't be ___ .",
+    "options": [
+      "any better",
+      "any worse",
+      "so bad",
+      "the best"
+    ],
+    "correct_answers": [
+      "any better"
+    ],
+    "explanation": "The source dataset's answer is \"any better\" (topic: comparisons). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-041",
+    "title": "Cloze: conditionals",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "conditionals"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Can't you drive a little faster? - No. If I ___ another speeding ticket, my dad would take away my car.",
+    "options": [
+      "got",
+      "had got",
+      "would get",
+      "would have got"
+    ],
+    "correct_answers": [
+      "got"
+    ],
+    "explanation": "The source dataset's answer is \"got\" (topic: conditionals). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-042",
+    "title": "Cloze: future simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_future"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Andy, can you help me sweep the floor? - OK, mum. I ___ that after I send this email.",
+    "options": [
+      "will do",
+      "did",
+      "am doing",
+      "do"
+    ],
+    "correct_answers": [
+      "will do"
+    ],
+    "explanation": "The source dataset's answer is \"will do\" (topic: future simple). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-043",
+    "title": "Cloze: modals",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "modals"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- All done! Let's swim, Martine! - Swimming! I just ___ get used to it in winter.",
+    "options": [
+      "can't",
+      "mustn't",
+      "shouldn't"
+    ],
+    "correct_answers": [
+      "can't"
+    ],
+    "explanation": "The source dataset's answer is \"can't\" (topic: modals). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-044",
+    "title": "Cloze: non finites",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "gerunds_infinitives"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Any predictions for the election? - Well, Janes is thought ___ a sure winner.",
+    "options": [
+      "to be",
+      "to have been",
+      "having been",
+      "being"
+    ],
+    "correct_answers": [
+      "to be"
+    ],
+    "explanation": "The source dataset's answer is \"to be\" (topic: non finites). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-045",
+    "title": "Cloze: passive",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "passive"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- A meeting ___ at 3 p. m. next Tuesday. - Will you go there?",
+    "options": [
+      "will be held",
+      "has been held",
+      "has held",
+      "will hold"
+    ],
+    "correct_answers": [
+      "will be held"
+    ],
+    "explanation": "The source dataset's answer is \"will be held\" (topic: passive). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-046",
+    "title": "Cloze: past continuous",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_past"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Bad luck, the washing machine has broken down again. - How come? It ___ all right this morning.",
+    "options": [
+      "was working",
+      "is working",
+      "had worked",
+      "Has worked"
+    ],
+    "correct_answers": [
+      "was working"
+    ],
+    "explanation": "The source dataset's answer is \"was working\" (topic: past continuous). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-047",
+    "title": "Cloze: past perfect",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Did Linda know the news? - Yes, no sooner ___ than I told her about it.",
+    "options": [
+      "had she arrived",
+      "she has arrived"
+    ],
+    "correct_answers": [
+      "had she arrived"
+    ],
+    "explanation": "The source dataset's answer is \"had she arrived\" (topic: past perfect). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-048",
+    "title": "Cloze: past simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_past"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Alice, could you tell me ___ New York city? - Sure. Last Saturday.",
+    "options": [
+      "When Tim left",
+      "when Tim will leave",
+      "when did Tim leave"
+    ],
+    "correct_answers": [
+      "When Tim left"
+    ],
+    "explanation": "The source dataset's answer is \"When Tim left\" (topic: past simple). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-049",
+    "title": "Cloze: personal pronouns",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "pronouns"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are these books yours, Mike? - No, they aren't. They belong to ___ .",
+    "options": [
+      "him",
+      "she",
+      "his",
+      "hers"
+    ],
+    "correct_answers": [
+      "him"
+    ],
+    "explanation": "The source dataset's answer is \"him\" (topic: personal pronouns). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-050",
+    "title": "Cloze: possessives",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "possessives"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Anna, is that red hat yours? - No, it's Sally's. And the red jacket is ___ , too.",
+    "options": [
+      "hers",
+      "his",
+      "mine"
+    ],
+    "correct_answers": [
+      "hers"
+    ],
+    "explanation": "The source dataset's answer is \"hers\" (topic: possessives). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-051",
+    "title": "Cloze: prepositions",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "prepositions"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Anyone who is ___ the law will be arrested. - I agree. Law is fair to everyone.",
+    "options": [
+      "against",
+      "for"
+    ],
+    "correct_answers": [
+      "against"
+    ],
+    "explanation": "The source dataset's answer is \"against\" (topic: prepositions). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-052",
+    "title": "Cloze: present continuous",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_present"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are all of you going to the north this summer? - Not all. I together with my children ___ going.",
+    "options": [
+      "am",
+      "be",
+      "are",
+      "is"
+    ],
+    "correct_answers": [
+      "am"
+    ],
+    "explanation": "The source dataset's answer is \"am\" (topic: present continuous). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-053",
+    "title": "Cloze: present perfect",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Alex: Why are you still here? It's almost eight o'clock. - Tom: Because I ___ my work. Don't worry. It's almost done.",
+    "options": [
+      "haven't finished",
+      "wasn't finishing",
+      "won't finish",
+      "wouldn't finish"
+    ],
+    "correct_answers": [
+      "haven't finished"
+    ],
+    "explanation": "The source dataset's answer is \"haven't finished\" (topic: present perfect). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-054",
+    "title": "Cloze: present simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_present"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are the boys looking at the blackboard? - No, they ___ .",
+    "options": [
+      "aren't",
+      "isn't"
+    ],
+    "correct_answers": [
+      "aren't"
+    ],
+    "explanation": "The source dataset's answer is \"aren't\" (topic: present simple). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-055",
+    "title": "Cloze: quantifiers",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "determiners_quantifiers"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Andy wins the first place! - Really? Sounds ___ to believe.",
+    "options": [
+      "too good",
+      "good enough",
+      "So good",
+      "quite good"
+    ],
+    "correct_answers": [
+      "too good"
+    ],
+    "explanation": "The source dataset's answer is \"too good\" (topic: quantifiers). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-056",
+    "title": "Cloze: relatives",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "relative_clauses"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Billy, what type of TV program is Running Man? - It is an outdoor game ___ is from Korea.",
+    "options": [
+      "that",
+      "who"
+    ],
+    "correct_answers": [
+      "that"
+    ],
+    "explanation": "The source dataset's answer is \"that\" (topic: relatives). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-057",
+    "title": "Cloze: wh questions",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "word_order"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- ___ many balls are there in the box? - Twelve.",
+    "options": [
+      "How",
+      "Whose"
+    ],
+    "correct_answers": [
+      "How"
+    ],
+    "explanation": "The source dataset's answer is \"How\" (topic: wh questions). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-058",
+    "title": "Cloze: articles",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "articles"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are your books on ___ chair? - Yes, they are.",
+    "options": [
+      "the",
+      "an",
+      "a"
+    ],
+    "correct_answers": [
+      "the"
+    ],
+    "explanation": "The source dataset's answer is \"the\" (topic: articles). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-059",
+    "title": "Cloze: comparisons",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "comparison"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are you feeling ___ ? - Yes. I'm fine now.",
+    "options": [
+      "any better",
+      "any well",
+      "quite good"
+    ],
+    "correct_answers": [
+      "any better"
+    ],
+    "explanation": "The source dataset's answer is \"any better\" (topic: comparisons). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-060",
+    "title": "Cloze: conditionals",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "conditionals"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Come and join us, Ben! - I'm afraid I can't. I'm too busy now. If I ___ time, I would certainly go.",
+    "options": [
+      "had",
+      "have",
+      "have had",
+      "will have"
+    ],
+    "correct_answers": [
+      "had"
+    ],
+    "explanation": "The source dataset's answer is \"had\" (topic: conditionals). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-061",
+    "title": "Cloze: future simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_future"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are you going to the concert next week? - I'd like to, but I ___ an exam then.",
+    "options": [
+      "will be taking",
+      "took",
+      "take",
+      "was taking"
+    ],
+    "correct_answers": [
+      "will be taking"
+    ],
+    "explanation": "The source dataset's answer is \"will be taking\" (topic: future simple). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-062",
+    "title": "Cloze: modals",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "modals"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- All of us ___ obey the traffic rules. - Yes, it's our duty.",
+    "options": [
+      "should",
+      "would",
+      "won't",
+      "shouldn't"
+    ],
+    "correct_answers": [
+      "should"
+    ],
+    "explanation": "The source dataset's answer is \"should\" (topic: modals). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-063",
+    "title": "Cloze: non finites",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "gerunds_infinitives"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are we allowed ___ the hall? - Sorry, I'm afraid not.",
+    "options": [
+      "to enter",
+      "entering",
+      "entered"
+    ],
+    "correct_answers": [
+      "to enter"
+    ],
+    "explanation": "The source dataset's answer is \"to enter\" (topic: non finites). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-064",
+    "title": "Cloze: passive",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "passive"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- A speech on Chinese history ___ in Chengdu Museum next week. - Great! I'm looking forward to it.",
+    "options": [
+      "will be given",
+      "has been given",
+      "is given"
+    ],
+    "correct_answers": [
+      "will be given"
+    ],
+    "explanation": "The source dataset's answer is \"will be given\" (topic: passive). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-065",
+    "title": "Cloze: past continuous",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_past"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Bob looks so tired. - Yes, he ___ computer games all the time before he came to school.",
+    "options": [
+      "was playing",
+      "has played",
+      "play"
+    ],
+    "correct_answers": [
+      "was playing"
+    ],
+    "explanation": "The source dataset's answer is \"was playing\" (topic: past continuous). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-066",
+    "title": "Cloze: past perfect",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Did he decide to take part in the competition? - Yes, of course. He ___ to.",
+    "options": [
+      "had been encouraged",
+      "has been encouraged"
+    ],
+    "correct_answers": [
+      "had been encouraged"
+    ],
+    "explanation": "The source dataset's answer is \"had been encouraged\" (topic: past perfect). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-067",
+    "title": "Cloze: past simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_past"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Ann has finished her homework, hasn't she? - Yes. She ___ it an hour ago.",
+    "options": [
+      "finished",
+      "will finish",
+      "has finished",
+      "finishes"
+    ],
+    "correct_answers": [
+      "finished"
+    ],
+    "explanation": "The source dataset's answer is \"finished\" (topic: past simple). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-068",
+    "title": "Cloze: personal pronouns",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "pronouns"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are you good at English? - No. Sometimes my friend Ann helps ___ . ",
+    "options": [
+      "me",
+      "she",
+      "I",
+      "her"
+    ],
+    "correct_answers": [
+      "me"
+    ],
+    "explanation": "The source dataset's answer is \"me\" (topic: personal pronouns). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-069",
+    "title": "Cloze: possessives",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "possessives"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Annie, ___ books are all over the place. - Sorry, mum. I'll put them away.",
+    "options": [
+      "your",
+      "yours",
+      "you",
+      "yourself"
+    ],
+    "correct_answers": [
+      "your"
+    ],
+    "explanation": "The source dataset's answer is \"your\" (topic: possessives). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-070",
+    "title": "Cloze: prepositions",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "prepositions"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are you paying cash for these PC softwares? - No, ___ cheque.",
+    "options": [
+      "by",
+      "for",
+      "in",
+      "through"
+    ],
+    "correct_answers": [
+      "by"
+    ],
+    "explanation": "The source dataset's answer is \"by\" (topic: prepositions). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-071",
+    "title": "Cloze: present continuous",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_present"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are these your sheep? - No. Mine ___ on grass at the foot of the hill.",
+    "options": [
+      "are feeding",
+      "feed",
+      "is feeding",
+      "is fed"
+    ],
+    "correct_answers": [
+      "are feeding"
+    ],
+    "explanation": "The source dataset's answer is \"are feeding\" (topic: present continuous). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-072",
+    "title": "Cloze: present perfect",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Alice, why aren't you at work today? - I ___ a day off.",
+    "options": [
+      "have been given",
+      "gave",
+      "was given",
+      "have given"
+    ],
+    "correct_answers": [
+      "have been given"
+    ],
+    "explanation": "The source dataset's answer is \"have been given\" (topic: present perfect). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-073",
+    "title": "Cloze: present simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_present"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are there any mountains? - No, there ___ .",
+    "options": [
+      "aren't",
+      "isnt"
+    ],
+    "correct_answers": [
+      "aren't"
+    ],
+    "explanation": "The source dataset's answer is \"aren't\" (topic: present simple). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-074",
+    "title": "Cloze: quantifiers",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "determiners_quantifiers"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Ann is unhappy because there are ___ rules in her family. - So she is.",
+    "options": [
+      "too many",
+      "too much"
+    ],
+    "correct_answers": [
+      "too many"
+    ],
+    "explanation": "The source dataset's answer is \"too many\" (topic: quantifiers). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-075",
+    "title": "Cloze: relatives",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "relative_clauses"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Can I help you, sir?  - I'm looking for a book ___ is about loving animals.",
+    "options": [
+      "which",
+      "who",
+      "where"
+    ],
+    "correct_answers": [
+      "which"
+    ],
+    "explanation": "The source dataset's answer is \"which\" (topic: relatives). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-076",
+    "title": "Cloze: wh questions",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "word_order"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- ___ many birthdays are there in January in your family? - Three.",
+    "options": [
+      "How",
+      "When"
+    ],
+    "correct_answers": [
+      "How"
+    ],
+    "explanation": "The source dataset's answer is \"How\" (topic: wh questions). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-077",
+    "title": "Cloze: articles",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "articles"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Be careful ! There is ___ dog lying on the ground. - Thanks a lot.",
+    "options": [
+      "a",
+      "the",
+      "an"
+    ],
+    "correct_answers": [
+      "a"
+    ],
+    "explanation": "The source dataset's answer is \"a\" (topic: articles). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-078",
+    "title": "Cloze: comparisons",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "comparison"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are you feeling better now? - I'm not sure, perhaps even ___ . I'm afraid the medicine doesn't work on me.",
+    "options": [
+      "worse",
+      "good",
+      "better"
+    ],
+    "correct_answers": [
+      "worse"
+    ],
+    "explanation": "The source dataset's answer is \"worse\" (topic: comparisons). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-079",
+    "title": "Cloze: conditionals",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "conditionals"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Did you catch the plane? - No. if I had hurried, I ___ .",
+    "options": [
+      "would have",
+      "could"
+    ],
+    "correct_answers": [
+      "would have"
+    ],
+    "explanation": "The source dataset's answer is \"would have\" (topic: conditionals). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-080",
+    "title": "Cloze: future simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_future"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are you ready to go shopping? - Wait a minute. I ___ a list of things that we need.",
+    "options": [
+      "will make",
+      "make",
+      "would make",
+      "made"
+    ],
+    "correct_answers": [
+      "will make"
+    ],
+    "explanation": "The source dataset's answer is \"will make\" (topic: future simple). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-081",
+    "title": "Cloze: modals",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "modals"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Amazing! You ___ wear slippers at work! - Don't you know it's a fashion?",
+    "options": [
+      "should",
+      "can",
+      "may",
+      "must"
+    ],
+    "correct_answers": [
+      "should"
+    ],
+    "explanation": "The source dataset's answer is \"should\" (topic: modals). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-082",
+    "title": "Cloze: non finites",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "gerunds_infinitives"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are you a student ? - No, but l used ___ .",
+    "options": [
+      "to be",
+      "to was"
+    ],
+    "correct_answers": [
+      "to be"
+    ],
+    "explanation": "The source dataset's answer is \"to be\" (topic: non finites). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-083",
+    "title": "Cloze: passive",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "passive"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- A sports meeting is going to ___ next month. - Oh, that's wonderful.",
+    "options": [
+      "be organized",
+      "have been organized",
+      "be organizing",
+      "organize"
+    ],
+    "correct_answers": [
+      "be organized"
+    ],
+    "explanation": "The source dataset's answer is \"be organized\" (topic: passive). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-084",
+    "title": "Cloze: past continuous",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_past"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Cathy, did you attend the lecture given by Mr Black last night? - No. I ___ a report at the office.",
+    "options": [
+      "was writing",
+      "have been writing",
+      "wrote",
+      "had written"
+    ],
+    "correct_answers": [
+      "was writing"
+    ],
+    "explanation": "The source dataset's answer is \"was writing\" (topic: past continuous). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-085",
+    "title": "Cloze: past perfect",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Did he get the job finally? - Though he ___ well before the gob interview, he failed to answer some important questions.",
+    "options": [
+      "had prepared",
+      "would prepare",
+      "was preparing",
+      "has prepared"
+    ],
+    "correct_answers": [
+      "had prepared"
+    ],
+    "explanation": "The source dataset's answer is \"had prepared\" (topic: past perfect). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-086",
+    "title": "Cloze: past simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_past"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Ann is in hospital. - Oh really? I ___ . I'll go and visit her tomorrow.",
+    "options": [
+      "didn't know",
+      "don't know",
+      "haven't known",
+      "won't know"
+    ],
+    "correct_answers": [
+      "didn't know"
+    ],
+    "explanation": "The source dataset's answer is \"didn't know\" (topic: past simple). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-087",
+    "title": "Cloze: personal pronouns",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "pronouns"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are you sure Alex is leaving the job? - Yes. He told me about it ___ .",
+    "options": [
+      "himself",
+      "his",
+      "him"
+    ],
+    "correct_answers": [
+      "himself"
+    ],
+    "explanation": "The source dataset's answer is \"himself\" (topic: personal pronouns). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-088",
+    "title": "Cloze: possessives",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "possessives"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are ___ friends tourists, too? - Yes, they are.",
+    "options": [
+      "their",
+      "we",
+      "you",
+      "they"
+    ],
+    "correct_answers": [
+      "their"
+    ],
+    "explanation": "The source dataset's answer is \"their\" (topic: possessives). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-089",
+    "title": "Cloze: prepositions",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "prepositions"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are you sure our class will win the football game ___ Class Six? - You bet.",
+    "options": [
+      "against",
+      "from",
+      "with",
+      "in"
+    ],
+    "correct_answers": [
+      "against"
+    ],
+    "explanation": "The source dataset's answer is \"against\" (topic: prepositions). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-090",
+    "title": "Cloze: present continuous",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_present"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are you busy these days? - Yes, of course. I ___ a book about English teaching.",
+    "options": [
+      "am writing",
+      "have written",
+      "wrote",
+      "write"
+    ],
+    "correct_answers": [
+      "am writing"
+    ],
+    "explanation": "The source dataset's answer is \"am writing\" (topic: present continuous). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-091",
+    "title": "Cloze: present perfect",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Am I late? - Don't worry. Your favourite broadcast ___ yet.",
+    "options": [
+      "hasn't started",
+      "didn't start",
+      "doesn't start",
+      "won't start"
+    ],
+    "correct_answers": [
+      "hasn't started"
+    ],
+    "explanation": "The source dataset's answer is \"hasn't started\" (topic: present perfect). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-092",
+    "title": "Cloze: present simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_present"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are there sweets under the table? - Yes, ___ .",
+    "options": [
+      "there are",
+      "there is"
+    ],
+    "correct_answers": [
+      "there are"
+    ],
+    "explanation": "The source dataset's answer is \"there are\" (topic: present simple). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-093",
+    "title": "Cloze: quantifiers",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "determiners_quantifiers"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Are there ___ books to read in your bag? - Yes. But I only have textbooks.",
+    "options": [
+      "any",
+      "some"
+    ],
+    "correct_answers": [
+      "any"
+    ],
+    "explanation": "The source dataset's answer is \"any\" (topic: quantifiers). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-094",
+    "title": "Cloze: relatives",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "relative_clauses"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- Can I use the bike ___ you bought yesterday? - Certainly.",
+    "options": [
+      "which",
+      "whom",
+      "who"
+    ],
+    "correct_answers": [
+      "which"
+    ],
+    "explanation": "The source dataset's answer is \"which\" (topic: relatives). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "ext-mcc-095",
+    "title": "Cloze: wh questions",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "word_order"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that best completes the conversation.",
+    "prompt": "- ___ many books are there in your bag? - About ten.",
+    "options": [
+      "How",
+      "Where"
+    ],
+    "correct_answers": [
+      "How"
+    ],
+    "explanation": "The source dataset's answer is \"How\" (topic: wh questions). The dataset provides no explanation; one must be written and the CEFR level confirmed during human review.",
+    "source": {
+      "kind": "imported",
+      "title": "English grammar multiple-choice cloze dataset (ZanichelliEditore)",
+      "url": "https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation",
+      "licence": "CC BY 4.0"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  }
+]

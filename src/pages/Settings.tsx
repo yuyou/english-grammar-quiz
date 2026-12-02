@@ -1,11 +1,13 @@
 import { useState } from 'react';
 import { useProfile } from '../app/state';
 import { exportProfile } from '../features/progress/store';
+import { contentCredits } from '../lib/content';
 import type { Cefr } from '../features/exercises/types';
 
 export function Settings() {
   const { p, mutate, reset } = useProfile();
   const [confirmReset, setConfirmReset] = useState(false);
+  const credits = contentCredits();
 
   function set<K extends keyof typeof p.settings>(k: K, v: (typeof p.settings)[K]) {
     mutate((p) => { p.settings[k] = v; });
@@ -35,6 +37,30 @@ export function Settings() {
           <option value="fi">Finnish</option>
         </select>
       </label>
+
+      <h2>Content &amp; credits</h2>
+      <p>
+        {credits.original} exercises written for this app
+        {credits.imported > 0 && <>, {credits.imported} imported from open-licensed datasets.</>}
+      </p>
+      {credits.packs.length > 0 && (
+        <ul className="credits">
+          {credits.packs.map((c) => (
+            <li key={c.title}>
+              {c.url ? (
+                <a href={c.url} target="_blank" rel="noopener noreferrer">{c.title}</a>
+              ) : (
+                c.title
+              )}{' '}— {c.licence}, {c.count} exercises
+              {c.unreviewed > 0 && (
+                <span className="chip chip-muted" title={`Still to check: ${c.unreviewed} of ${c.count} exercises`}>
+                  {c.unreviewed} awaiting review
+                </span>
+              )}
+            </li>
+          ))}
+        </ul>
+      )}
 
       <h2>Your data</h2>
       <p>Everything is stored locally in your browser — no account, no server.</p>

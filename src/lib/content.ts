@@ -51,6 +51,34 @@ export function exerciseById(id: string): Exercise | undefined {
   return allExercises().find((e) => e.id === id);
 }
 
+export interface ContentCredit {
+  title: string;
+  url: string | null;
+  licence: string;
+  count: number;
+  unreviewed: number;
+}
+
+/** Per-dataset provenance summary for the credits UI (stable for the bundled registry). */
+export function contentCredits(): { original: number; imported: number; packs: ContentCredit[] } {
+  const packs = new Map<string, ContentCredit>();
+  let original = 0;
+  for (const e of allExercises()) {
+    if (e.source.kind !== 'imported') { original++; continue; }
+    const c = packs.get(e.source.title) ?? {
+      title: e.source.title, url: e.source.url, licence: e.source.licence, count: 0, unreviewed: 0,
+    };
+    c.count += 1;
+    if (e.review.status !== 'human_reviewed') c.unreviewed += 1;
+    packs.set(e.source.title, c);
+  }
+  return {
+    original,
+    imported: allExercises().length - original,
+    packs: [...packs.values()].sort((a, b) => a.title.localeCompare(b.title)),
+  };
+}
+
 export function exercisesForTopics(topics: string[]): Exercise[] {
   if (!topics.length) return allExercises();
   return allExercises().filter((e) => e.topics.some((t) => topics.includes(t)));

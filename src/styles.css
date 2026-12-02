@@ -125,6 +125,16 @@ h1 { font-size: 1.55rem; } h2 { font-size: 1.2rem; } h3 { font-size: 1.05rem; ma
 .feedback.saved { background: #f2f5fa; }
 .example { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin: 6px 0; }
 .example .note { margin: 2px 0 0; color: var(--muted); font-size: 0.9rem; }
+.credits { margin: 4px 0 12px; padding-left: 20px; }
+.credits li { margin: 4px 0; }
+
+.err-line { color: var(--bad); }
+.field input { width: 100%; padding: 9px 11px; border: 1px solid var(--line); border-radius: 8px; font: inherit; }
+.admin-table { width: 100%; border-collapse: collapse; margin: 4px 0 14px; font-size: 0.9rem; }
+.admin-table th, .admin-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.admin-table td.actions { white-space: nowrap; }
+.pw-reset { display: inline-flex; gap: 6px; align-items: center; }
+.pw-reset input { padding: 5px 8px; border: 1px solid var(--line); border-radius: 8px; font: inherit; width: 11em; }
 .src-note { color: var(--muted); font-size: 0.8rem; margin-top: 10px; }
 
 .summary .big-score { font-size: 1.8rem; font-weight: 800; margin: 6px 0; }
@@ -171,6 +181,15 @@ h1 { font-size: 1.55rem; } h2 { font-size: 1.2rem; } h3 { font-size: 1.05rem; ma
 @media (max-width: 640px) {
   .match-row { grid-template-columns: 1fr; }
   .hero { padding: 20px; }
+  /* bigger touch targets; native pickers scale with the control's font size */
+  .field { margin: 16px 0; }
+  select, .field input, textarea {
+    width: 100%;
+    font-size: 1.1rem;
+    padding: 13px 14px;
+    min-height: 48px;
+  }
+  textarea.answer { min-height: 7em; }
 }
 
 @media (prefers-reduced-motion: reduce) {

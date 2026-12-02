@@ -7,10 +7,13 @@
 //   POST /api/register            {username, password} -> creates account + session
 //   POST /api/login               {username, password} -> session cookie
 //   POST /api/logout              clears session
-//   GET  /api/me                  {username} | 401
+//   GET  /api/me                  {username, role} | 401
+//   GET  /api/signup-open         {open} — public, drives the login page
 //   GET  /api/profile             {profile|null}       | 401
 //   PUT  /api/profile             body = profile JSON  | 401
 //   DELETE /api/profile           clears stored profile | 401
+//   GET  /api/admin/settings      {signupOpen}          | 403 (admin only)
+//   POST /api/admin/settings      {signupOpen: bool}    | 403
 //   GET  /api/admin/users         list users            | 403 (admin only)
 //   POST /api/admin/users         {username,password,role?} create | 403
 //   POST /api/admin/users/:id/role     {role} promote/demote       | 403
@@ -60,6 +63,10 @@ db.exec(`
     json TEXT NOT NULL,
     updated_at INTEGER NOT NULL
   );
+  CREATE TABLE IF NOT EXISTS settings (
+    key TEXT PRIMARY KEY,
+    value TEXT NOT NULL
+  );
 `);
 
 // Migration for databases created before roles existed: add the missing
@@ -70,6 +77,23 @@ if (!userCols.includes('last_seen')) db.exec(`ALTER TABLE users ADD COLUMN last_
 if (!db.prepare(`SELECT 1 FROM users WHERE role = 'admin' LIMIT 1`).get()) {
   const first = db.prepare('SELECT id FROM users ORDER BY id LIMIT 1').get();
   if (first) db.prepare(`UPDATE users SET role = 'admin' WHERE id = ?`).run(first.id);
+}
+
+// ------------------------------------------------------------ settings
+function getSetting(key, fallback) {
+  const row = db.prepare('SELECT value FROM settings WHERE key = ?').get(key);
+  return row ? row.value : fallback;
+}
+function setSetting(key, value) {
+  db.prepare(`INSERT INTO settings (key, value) VALUES (?, ?)
+              ON CONFLICT(key) DO UPDATE SET value = excluded.value`)
+    .run(key, value);
+}
+// Admins can close self-service signup; a database with no accounts must
+// always allow the very first one through, otherwise nobody could get in.
+function signupsOpen() {
+  if (!db.prepare('SELECT id FROM users LIMIT 1').get()) return true;
+  return getSetting('signup_open', '1') !== '0';
 }
 
 // ------------------------------------------------------------ passwords
@@ -233,6 +257,9 @@ const LOGIN_PAGE = `<!doctype html>
   }
   t.addEventListener('click', () => setMode(mode === 'login' ? 'register' : 'login'));
   t.addEventListener('keydown', (ev) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); t.click(); } });
+  fetch('/api/signup-open').then((r) => r.json())
+    .then((d) => { if (d && d.open === false) s.style.display = 'none'; })
+    .catch(() => {});
   f.addEventListener('submit', async (ev) => {
     ev.preventDefault();
     e.classList.remove('show');
@@ -270,10 +297,12 @@ const server = createServer(async (req, res) => {
   const user = currentUser(req);
 
   if (path === '/healthz' && method === 'GET') { send(res, 200, 'ok', { 'Content-Type': 'text/plain' }); return; }
+  if (path === '/api/signup-open' && method === 'GET') { send(res, 200, { open: signupsOpen() }); return; }
 
   // ------------------------------------------------ auth endpoints
   if (path === '/api/register' && method === 'POST') {
     if (rateLimited(ip)) { send(res, 429, { error: 'Too many attempts, try again in a minute.' }); return; }
+    if (!signupsOpen()) { send(res, 403, { error: 'New signups are disabled — ask an administrator for an account.' }); return; }
     let body;
     try { body = await readJson(req); } catch { send(res, 400, { error: 'Invalid JSON.' }); return; }
     const username = String(body.username || '').trim().toLowerCase();
@@ -339,6 +368,21 @@ const server = createServer(async (req, res) => {
     }
   }
   // ------------------------------------------------ admin endpoints
+  if (path === '/api/admin/settings') {
+    if (!user) { send(res, 401, { error: 'Not signed in.' }); return; }
+    if (user.role !== 'admin') { send(res, 403, { error: 'Admin only.' }); return; }
+    if (method === 'GET') { send(res, 200, { signupOpen: signupsOpen() }); return; }
+    if (method === 'POST') {
+      let body;
+      try { body = await readJson(req); } catch { send(res, 400, { error: 'Invalid JSON.' }); return; }
+      if (typeof body.signupOpen !== 'boolean') { send(res, 400, { error: 'signupOpen must be true or false.' }); return; }
+      setSetting('signup_open', body.signupOpen ? '1' : '0');
+      send(res, 200, { ok: true, signupOpen: body.signupOpen });
+      return;
+    }
+    send(res, 405, { error: 'Method not allowed.' });
+    return;
+  }
   if (path === '/api/admin/users' || path.startsWith('/api/admin/users/')) {
     if (!user) { send(res, 401, { error: 'Not signed in.' }); return; }
     if (user.role !== 'admin') { send(res, 403, { error: 'Admin only.' }); return; }

@@ -53,7 +53,17 @@ export function validateExercises(all, taxonomy) {
         errors.push(`${where}: estimated_seconds too small`);
       if (!ex.instruction?.trim()) errors.push(`${where}: instruction required`);
       if (!ex.explanation?.trim()) errors.push(`${where}: explanation required`);
-      if (!ex.source?.kind) errors.push(`${where}: source.kind required`);
+      if (!['original', 'linked', 'imported'].includes(ex.source?.kind)) {
+        errors.push(`${where}: source.kind must be original|linked|imported (got '${ex.source?.kind}')`);
+      }
+      if (ex.source?.kind === 'imported') {
+        // AGENT.md §3.2/§12: external content must keep licence+URL and wait for human review
+        if (!ex.source.licence?.trim()) errors.push(`${where}: imported item requires source.licence`);
+        if (!ex.source.url?.trim()) errors.push(`${where}: imported item requires source.url`);
+        if (ex.review?.status === 'human_reviewed' && !ex.review.reviewer?.trim()) {
+          errors.push(`${where}: imported item human_reviewed without reviewer name`);
+        }
+      }
       if (!ex.review?.status || !REVIEW.has(ex.review.status)) errors.push(`${where}: bad review status`);
       if (ex.review?.status === 'human_reviewed' && !ex.review.reviewer)
         errors.push(`${where}: human_reviewed requires reviewer`);

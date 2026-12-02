@@ -1,0 +1,72 @@
+{
+  "categories": [
+    {
+      "id": "grammar",
+      "label": "Grammar",
+      "labelFi": "Kielioppi",
+      "tags": [
+        { "id": "tenses_present", "label": "Present tenses", "labelFi": "Preesens muodot" },
+        { "id": "tenses_past", "label": "Past tenses", "labelFi": "Menneet muodot" },
+        { "id": "tenses_perfect", "label": "Perfect tenses", "labelFi": "Perfektimuodot" },
+        { "id": "tenses_future", "label": "Future forms", "labelFi": "Tulevan aika" },
+        { "id": "tense_sequence", "label": "Tense consistency", "labelFi": "Aikojen yhdenmukaisuus" },
+        { "id": "modals", "label": "Modal verbs", "labelFi": "Modaaliverbit" },
+        { "id": "modals_perfect", "label": "Modal perfects", "labelFi": "Modaaliperfektit" },
+        { "id": "conditionals", "label": "Conditionals", "labelFi": "Ehtolauseet" },
+        { "id": "conditionals_mixed", "label": "Mixed conditionals", "labelFi": "Sekaehtolauseet" },
+        { "id": "passive", "label": "Passive voice", "labelFi": "Passiivi" },
+        { "id": "reported_speech", "label": "Reported speech", "labelFi": "Epäsuora puhe" },
+        { "id": "articles", "label": "Articles", "labelFi": "Artikkelit" },
+        { "id": "determiners_quantifiers", "label": "Determiners & quantifiers", "labelFi": "Determinaattorit" },
+        { "id": "nouns_countability", "label": "Countable & uncountable nouns", "labelFi": "Laskettavat nimet" },
+        { "id": "possessives", "label": "Possessives", "labelFi": "Genetiivi" },
+        { "id": "pronouns", "label": "Pronouns & reference", "labelFi": "Pronomini" },
+        { "id": "relative_clauses", "label": "Relative clauses", "labelFi": "Relatiivilauseet" },
+        { "id": "clauses_noun", "label": "Noun clauses", "labelFi": "Substantivilauseet" },
+        { "id": "clauses_adverbial", "label": "Adverbial clauses", "labelFi": "Adverbivilauseet" },
+        { "id": "adjectives_adverbs", "label": "Adjectives & adverbs", "labelFi": "Adjektiivit & adverb" },
+        { "id": "comparison", "label": "Comparison", "labelFi": "Vertailu" },
+        { "id": "prepositions", "label": "Prepositions", "labelFi": "Prepositiot" },
+        { "id": "dependent_prepositions", "label": "Dependent prepositions", "labelFi": "Verbin prepositio" },
+        { "id": "gerunds_infinitives", "label": "Gerunds & infinitives", "labelFi": "Gerundi & infinitiivi" },
+        { "id": "verb_patterns", "label": "Verb patterns", "labelFi": "Verbien rakenteet" },
+        { "id": "word_order", "label": "Word order & inversion", "labelFi": "Sanajärjestys" },
+        { "id": "agreement", "label": "Agreement", "labelFi": "Subjektin ja verbin kongruenssi" },
+        { "id": "conjunctions_linking", "label": "Linking words", "labelFi": "Konjunktiot" },
+        { "id": "punctuation_boundaries", "label": "Punctuation & sentence boundaries", "labelFi": "Välimerkitys" },
+        { "id": "error_identification", "label": "Error identification", "labelFi": "Virheiden tunnistus" }
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "label": "Vocabulary & language use",
+      "labelFi": "Sanasto ja kielellinen ilmaisu",
+      "tags": [
+        { "id": "contextual_synonyms", "label": "Contextual synonyms", "labelFi": "Kontekstuaaliset synonyymit" },
+        { "id": "antonyms_context", "label": "Antonyms in context", "labelFi": "Kontekstuaaliset antonymit" },
+        { "id": "collocations", "label": "Collocations", "labelFi": "Kolokaatiot" },
+        { "id": "phrasal_verbs", "label": "Phrasal verbs", "labelFi": "Frassiverbit" },
+        { "id": "idioms_fixed", "label": "Idioms & fixed expressions", "labelFi": "Ilmaukset" },
+        { "id": "word_formation", "label": "Word formation", "labelFi": "Johdokset" },
+        { "id": "prefixes_suffixes", "label": "Prefixes & suffixes", "labelFi": "Etuliitteet ja jälkiliitteet" },
+        { "id": "confusing_words", "label": "Confusing words", "labelFi": "Sekoittamiset" },
+        { "id": "register_formality", "label": "Register & formality", "labelFi": "Rekisteri" },
+        { "id": "lexical_choice", "label": "Lexical choice in context", "labelFi": "Sanavalinta" },
+        { "id": "spelling_homophones", "label": "Spelling & homophones", "labelFi": "Oikeinkirjoitus" }
+      ]
+    }
+  ],
+  "formats": [
+    "multiple_choice",
+    "gap_fill",
+    "multi_gap_fill",
+    "error_correction",
+    "sentence_transformation",
+    "word_formation",
+    "sentence_ordering",
+    "matching",
+    "contextual_vocabulary",
+    "short_explanation"
+  ],
+  "cefr_levels": ["A2", "B1", "B2", "C1", "C2"]
+}

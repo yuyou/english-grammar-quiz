@@ -16,6 +16,10 @@ pnpm run validate-content   # schema + metadata check over all exercises
 pnpm run test               # vitest unit tests
 pnpm run build              # tsc -b && vite build -> dist/
 
+# import an openly-licensed exercise dataset (validates before writing):
+node scripts/import-exercises.mjs mcc-cloze --in dataset.json --limit 95
+node scripts/import-exercises.mjs elispeak-mistakes --in mistakes.jsonl
+
 # serve the built app with per-user accounts (zero-dependency Node server):
 pnpm start                  # http://localhost:8090  (PORT env var to change)
 
@@ -62,6 +66,7 @@ src/pages/             views (dashboard, library, day, review, exam, progress…
 src/app/               routing shell, profile state, auth API wrapper
 server/server.mjs      auth + static server (node:http, node:sqlite — no deps)
 scripts/validate-content.mjs  content schema/review-metadata gate
+scripts/import-exercises.mjs  open-licence dataset importer (see docs/research/source-catalog.md §E)
 docs/                  research notes, product specs, content guidelines
 ```
 
@@ -74,8 +79,9 @@ normalisation rules (apostrophes and hyphens stay significant) are defined in
 ## Verification
 
 - `pnpm run test` — 33 unit tests (answer evaluation, progress/XP rules, dates).
-- `pnpm run validate-content` — all 100 exercises valid across 7 files.
-- `pnpm run build` — type-checked build (~95 kB gzipped JS).
+- `pnpm run validate-content` — all 221 exercises valid across 9 files (100 original
+  authored + 121 imported from open-licence packs, imports held at `needs_human_review`).
+- `pnpm run build` — type-checked build (~105 kB gzipped JS).
 - End-to-end browser pass (Dec 2026): register → diagnostic → topic session →
   review → mock exam → final assessment (20/20, +25 percentage points over the
   diagnostic), with landmarks/labels/aria-live checked on every view.

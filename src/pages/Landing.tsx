@@ -1,8 +1,8 @@
 import { navigate } from '../lib/router';
-import { allExercises } from '../lib/content';
+import { contentCredits } from '../lib/content';
 
 export function Landing() {
-  const n = allExercises().length;
+  const credits = contentCredits();
   return (
     <section className="hero card">
       <h1>English Grammar Challenge</h1>
@@ -12,7 +12,7 @@ export function Landing() {
       </p>
       <ul className="hero-points">
         <li>Short daily sessions with instant, explained feedback</li>
-        <li>{n} original exercises across 10 task formats and 40+ grammar &amp; language-use topics</li>
+        <li>{credits.original} original and {credits.imported} open-licence exercises (all sources credited) across 10 task formats and 40+ grammar &amp; language-use topics</li>
         <li>Diagnostic first, then a curriculum that adapts to your weak spots</li>
         <li>XP, streaks and badges that track real mastery — not just clicks</li>
       </ul>

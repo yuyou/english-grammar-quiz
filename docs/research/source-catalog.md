@@ -43,9 +43,38 @@ sources are marked as such.
 
 ## D. Internal (original) content sources
 
-All exercises in `src/data/exercises/` are authored originally for this project
-(`source.type: original`). No exam passages, audio scripts, or Abitreenit question stems are
-reproduced. Only short factual observations about formats go into docs.
+Exercises in `src/data/exercises/*.json` other than the `external-*` packs are authored
+originally for this project (`source.type: original`). No exam passages, audio scripts,
+or Abitreenit question stems are reproduced. Only short factual observations about
+formats go into docs. The `external-*` packs are openly-licensed imports governed by §E.
+
+## E. Open-licensed exercise datasets (imported via `scripts/import-exercises.mjs`)
+
+| ID | Dataset | Licence | URL | Status (checked 2026-12-02) |
+|---|---|---|---|---|
+| E1 | ZanichelliEditore — English grammar multiple-choice cloze dataset | CC BY 4.0 | https://github.com/ZanichelliEditore/english-grammar-multiple-choice-generation | Verified (README + LICENSE); 27,514 cloze items over 19 grammar topics; 95 sampled evenly into `external-mcc-cloze.json` |
+| E2 | Elispeak — common-english-mistakes | MIT | https://github.com/elispeak/elispeak-common-english-mistakes | Verified; 40 learner-error records, 26 convertible into `external-elispeak-mistakes.json` |
+| E3 | CEFR-J Grammar Profile (olp-en-cefrj) | © Tono Lab, TUFS (free to reference) | https://github.com/openlanguageprofiles/olp-en-cefrj | Not exercises; useful for CEFR-tagging the taxonomy later |
+
+Checked and NOT usable in the product (licence or provenance):
+HuggingFace `AbhinavPullat/english-practical-grammar` (CC BY-NC 4.0, items derived from a
+copyrighted textbook — experiments only); UniversalCEFR / BEAST-2019 / `cefr-asag` /
+`elg-cefr-en` / `kwiziq-es` (CC BY-NC[-SA] corpora — level-drop research, not exercises);
+MeloLingua (graded stories, not exercises).
+
+Import workflow and review gate:
+
+- `node scripts/import-exercises.mjs <profile> --in <file> [--limit N] [--cefr B2]`
+  converts, maps source topics onto `src/data/taxonomy.json` tags, runs the full
+  `validate-content` check, and refuses to write on any error.
+- Every imported item carries `source.kind: "imported"` with title/URL/licence, ids
+  namespaced `ext-<ns>-NNN`, and `review.status: "needs_human_review"` until a human
+  fixes language defects, confirms CEFR, and writes a real explanation (the MCC dataset
+  ships none and contains generation artefacts, e.g. "no longer no more a kid").
+- Imported items are labelled "community set" in the player and are never flagged
+  `diagnostic`, so Day 1/30 diagnostics stay 100 % original.
+- Attribution (CC BY 4.0): E1 items credit ZanichelliEditore via the exercise's
+  `source.title`/`source.url`, visible to users through the player tooltip.
 
 ## Rights & usage rules adopted
 

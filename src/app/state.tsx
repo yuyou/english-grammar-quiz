@@ -7,6 +7,7 @@ type Ctx = {
   mutate: (fn: (p: Profile) => void) => void;
   reset: () => void;
   user: string | null;
+  role: string | null;
   signedIn: boolean;
   signOut: () => void;
 };
@@ -16,6 +17,7 @@ const ProfileCtx = createContext<Ctx | null>(null);
 export function ProfileProvider({ children }: { children: React.ReactNode }) {
   const [p, setP] = useState<Profile>(() => loadProfile() ?? defaultProfile());
   const [user, setUser] = useState<string | null>(null);
+  const [role, setRole] = useState<string | null>(null);
   const serverSync = useRef(false);
   const pending = useRef<Profile | null>(null);
   const timer = useRef<number | undefined>(undefined);
@@ -41,9 +43,10 @@ export function ProfileProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     let cancelled = false;
     void (async () => {
-      const me = await api<{ username: string }>('/api/me');
+      const me = await api<{ username: string; role?: string }>('/api/me');
       if (cancelled || me.status !== 200 || !me.data) return; // no server (dev) — localStorage mode
       setUser(me.data.username);
+      setRole(me.data.role ?? 'user');
       const got = await api<{ profile: Profile | null }>('/api/profile');
       if (cancelled) return;
       serverSync.current = true;
@@ -86,6 +89,7 @@ export function ProfileProvider({ children }: { children: React.ReactNode }) {
       setP(defaultProfile());
     },
     user,
+    role,
     signedIn: user !== null,
     signOut: () => {
       pushNow();

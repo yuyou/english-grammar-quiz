@@ -51,6 +51,11 @@ export function Player({ exercise: ex, onResult, onContinue, onRetry, onSimilar,
           <span className="chip">{ex.cefr}</span>
           <span className="chip">{'★'.repeat(ex.difficulty)}</span>
           <span className="chip">{formatLabel(ex.type)}</span>
+          {ex.source.kind === 'imported' && (
+            <span className="chip" title={`Imported from ${ex.source.title} (${ex.source.licence}) — not yet human-reviewed`}>
+              community set
+            </span>
+          )}
           {ex.topics.map((t) => (
             <Link key={t} to={`/lesson/${t}`} className="chip chip-link">{tagLabel(t)}</Link>
           ))}
@@ -123,6 +128,16 @@ function Feedback({ ex, result, submitted, onContinue, onRetry, onSimilar }: {
         </ul>
       )}
       <p className="explanation">{ex.explanation}</p>
+      {ex.source.kind === 'imported' && (
+        <p className="src-note">
+          Source:{' '}
+          {ex.source.url ? (
+            <a href={ex.source.url} target="_blank" rel="noopener noreferrer">{ex.source.title}</a>
+          ) : (
+            ex.source.title
+          )}{' '}— {ex.source.licence}
+        </p>
+      )}
       {wrongChoice && ex.distractor_explanations?.[wrongChoice] && (
         <p className="distractor">Why “{wrongChoice}” is wrong: {ex.distractor_explanations[wrongChoice]}</p>
       )}

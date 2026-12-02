@@ -1,0 +1,747 @@
+[
+  {
+    "id": "rel-001",
+    "title": "Relative pronoun in a non-defining clause",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "relative_clauses"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 40,
+    "diagnostic": true,
+    "instruction": "Choose the correct relative pronoun.",
+    "prompt": "The delegation, ___ arrived on the evening flight, was welcomed by the principal.",
+    "options": [
+      "who",
+      "which",
+      "whom",
+      "whose"
+    ],
+    "correct_answers": [
+      "who"
+    ],
+    "distractor_explanations": {
+      "which": "'Which' refers to things, not people (a delegation of people takes 'who' here).",
+      "whom": "'Whom' is only used when the pronoun is the OBJECT; here it is the subject of 'arrived'.",
+      "whose": "'Whose' expresses possession, which the sentence does not need."
+    },
+    "hints": [
+      "Is the pronoun the subject or the object of 'arrived'?",
+      "Non-defining clauses (with commas) about people use 'who', never 'that'."
+    ],
+    "explanation": "The pronoun is the subject of 'arrived' and refers to people, so 'who' is correct. Non-defining clauses can never use 'that'.",
+    "examples": [
+      {
+        "sentence": "My neighbour, who is a nurse, works nights."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "rel-002",
+    "title": "Possessive relative pronoun whose",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "relative_clauses"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 35,
+    "instruction": "Complete the sentence with one relative pronoun.",
+    "prompt": "We interviewed the researcher ___ work we had cited in our essay.",
+    "accepted": [
+      "whose"
+    ],
+    "hints": [
+      "The work BELONGS to the researcher.",
+      "Which possessive relative pronoun links a person to a thing they own?"
+    ],
+    "explanation": "'Whose' shows possession inside a relative clause: 'the researcher whose work we had cited'. It can also refer to things: 'the town whose museum closed'.",
+    "examples": [
+      {
+        "sentence": "That's the boy whose dog won the show."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "rel-003",
+    "title": "Why 'that' cannot follow a comma",
+    "type": "short_explanation",
+    "category": "grammar",
+    "topics": [
+      "relative_clauses"
+    ],
+    "cefr": "B2",
+    "difficulty": 4,
+    "estimated_seconds": 60,
+    "instruction": "In one or two sentences, explain what is wrong with this sentence and how to fix it.",
+    "prompt": "The book, that was published in 1999, is still in print.",
+    "accepted_keyword_sets": [
+      [
+        "that",
+        "which"
+      ],
+      [
+        "non-defining",
+        "which"
+      ],
+      [
+        "comma",
+        "which"
+      ]
+    ],
+    "model_answer": "'That' cannot introduce a non-defining (comma) relative clause; it should be 'which': The book, which was published in 1999, is still in print.",
+    "hints": [
+      "The commas make the clause extra information, not identifying information.",
+      "One of the two relative pronouns is banned after a comma."
+    ],
+    "explanation": "The commas mark a NON-DEFINING clause (extra information). 'That' is only possible in defining clauses, so the fix is 'The book, which was published in 1999, is still in print.'",
+    "examples": [
+      {
+        "sentence": "Defining: The book that changed my life. Non-defining: This book, which changed my life, ..."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "rel-004",
+    "title": "Word order in a sentence with a relative clause",
+    "type": "sentence_ordering",
+    "category": "grammar",
+    "topics": [
+      "relative_clauses",
+      "word_order"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 60,
+    "instruction": "Put the words in the correct order to form a sentence.",
+    "words": [
+      "is",
+      "who",
+      "the",
+      "chair",
+      "woman",
+      "that",
+      "job",
+      "applied",
+      "for",
+      "the"
+    ],
+    "answer": [
+      "the",
+      "woman",
+      "who",
+      "applied",
+      "for",
+      "that",
+      "job",
+      "is",
+      "the",
+      "chair"
+    ],
+    "explanation": "The relative clause 'who applied for that job' sits directly after the noun it describes: 'The woman who applied for that job is the chair.'",
+    "examples": [
+      {
+        "sentence": "The man who wrote this will speak next."
+      }
+    ],
+    "hints": [
+      "Find the main verb of the whole sentence ('is').",
+      "The 'who' clause must touch the noun it describes."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "pron-001",
+    "title": "Reciprocal pronouns",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "pronouns"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 35,
+    "instruction": "Complete the sentence with a two-word reciprocal pronoun.",
+    "prompt": "The two teams blamed ___ for the delay, so the referee stopped arguing with both of them.",
+    "accepted": [
+      "each other",
+      "one another"
+    ],
+    "hints": [
+      "Each team blamed the OTHER team.",
+      "The two words mean the same thing — either one fits."
+    ],
+    "explanation": "'Each other' and 'one another' express a mutual action between two or more parties. Here both teams blamed the other, so the reciprocal pronoun is needed.",
+    "examples": [
+      {
+        "sentence": "The sisters support each other."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "adjadv-001",
+    "title": "hard vs hardly",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "adjectives_adverbs"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 40,
+    "diagnostic": true,
+    "instruction": "Choose the correct option.",
+    "prompt": "She worked ___ and finished her essay ahead of schedule.",
+    "options": [
+      "hard",
+      "hardly",
+      "hardly at all",
+      "more hardly"
+    ],
+    "correct_answers": [
+      "hard"
+    ],
+    "distractor_explanations": {
+      "hardly": "'Hardly' means 'almost not at all' — it would contradict finishing early.",
+      "hardly at all": "Same meaning problem: 'worked hardly at all' clashes with finishing ahead of schedule.",
+      "more hardly": "'Hardly' does not take comparative -ly forms like this."
+    },
+    "hints": [
+      "The adverb of 'hard' (with effort) has the SAME form as the adjective.",
+      "'Hardly' is a completely different word meaning 'almost not'."
+    ],
+    "explanation": "'Work hard' uses hard as an adverb of manner. 'Hardly' means 'barely/almost not' and would reverse the meaning of the sentence.",
+    "examples": [
+      {
+        "sentence": "He hardly heard me. / He listened hard."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "adjadv-002",
+    "title": "Superlative with by far",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "comparison",
+      "adjectives_adverbs"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 35,
+    "instruction": "Put the adjective in brackets into the correct superlative form (include 'the').",
+    "prompt": "This is by far ___ (good) essay she has ever written.",
+    "accepted": [
+      "the best"
+    ],
+    "hints": [
+      "good – better – best.",
+      "Superlatives take 'the'."
+    ],
+    "explanation": "The superlative of 'good' is 'the best'. 'By far' simply intensifies it: 'by far the best essay she has ever written'.",
+    "examples": [
+      {
+        "sentence": "It was by far the hardest exam of the year."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "adjadv-003",
+    "title": "not nearly as ... as",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "comparison"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 40,
+    "instruction": "Choose the correct option.",
+    "prompt": "The remake was ___ as the original.",
+    "options": [
+      "not nearly as good",
+      "not nearly so better",
+      "not as goodly",
+      "nearly not as good"
+    ],
+    "correct_answers": [
+      "not nearly as good"
+    ],
+    "distractor_explanations": {
+      "not nearly so better": "The second 'as' part needs the base adjective, not a comparative.",
+      "not as goodly": "'Goodly' is not the adverb of 'good' and cannot follow 'as'.",
+      "nearly not as good": "The intensifier 'nearly' comes after 'not' in this pattern."
+    },
+    "hints": [
+      "The equality pattern is as + adjective + as.",
+      "'Not nearly as ... as' stresses a big difference."
+    ],
+    "explanation": "Inequality comparisons use 'not (nearly/where/as) + as + base adjective + as': 'not nearly as good as the original'.",
+    "examples": [
+      {
+        "sentence": "This hall is not nearly as big as the other one."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "adjadv-004",
+    "title": "enough after an adjective",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "adjectives_adverbs"
+    ],
+    "cefr": "B1",
+    "difficulty": 1,
+    "estimated_seconds": 25,
+    "instruction": "Write the missing word.",
+    "prompt": "The hallway was not wide ___ for two wheelchairs to pass each other.",
+    "accepted": [
+      "enough"
+    ],
+    "hints": [
+      "'Enough' comes AFTER the adjective it modifies.",
+      "wide + ___"
+    ],
+    "explanation": "'Enough' follows adjectives and precedes nouns: 'not wide enough', but 'not enough space'.",
+    "examples": [
+      {
+        "sentence": "old enough to vote / enough time"
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "adjadv-005",
+    "title": "Adverb instead of adjective",
+    "type": "error_correction",
+    "category": "grammar",
+    "topics": [
+      "adjectives_adverbs",
+      "error_identification"
+    ],
+    "cefr": "B1",
+    "difficulty": 1,
+    "estimated_seconds": 25,
+    "instruction": "Find the single grammatical error and write the correct word that should replace it.",
+    "items": [
+      {
+        "text": "He explained the rules very quick.",
+        "corrected": "quickly"
+      }
+    ],
+    "hints": [
+      "The word modifies the verb 'explained'.",
+      "Verbs are modified by adverbs, usually ending in -ly."
+    ],
+    "explanation": "Manner after a verb needs the adverb 'quickly', not the adjective 'quick'. Compare: 'a quick explanation' (adjective + noun).",
+    "examples": [
+      {
+        "sentence": "She speaks slowly."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "prep-001",
+    "title": "Dependent prepositions",
+    "type": "matching",
+    "category": "grammar",
+    "topics": [
+      "dependent_prepositions",
+      "prepositions"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "instruction": "Match each adjective or verb to its usual preposition.",
+    "pairs": [
+      {
+        "left": "good",
+        "right": "at"
+      },
+      {
+        "left": "interested",
+        "right": "in"
+      },
+      {
+        "left": "depend",
+        "right": "on"
+      },
+      {
+        "left": "married",
+        "right": "to"
+      }
+    ],
+    "explanation": "These combinations are fixed and must be learned as chunks: good at maths, interested in history, depend on the weather, married to a teacher. Note 'married TO', not 'with'.",
+    "examples": [
+      {
+        "sentence": "She is really good at languages."
+      }
+    ],
+    "hints": [
+      "Say each phrase aloud — the preposition belongs to the chunk.",
+      "'Married' behaves like a adjective here, not like a 'with' action."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "prep-002",
+    "title": "at / on / in with time and place",
+    "type": "multi_gap_fill",
+    "category": "grammar",
+    "topics": [
+      "prepositions"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 80,
+    "diagnostic": true,
+    "instruction": "Complete the passage with 'at', 'on' or 'in'.",
+    "passage": "The graduation ceremony starts {g1} 6 p.m. {g2} Friday evening {g3} the cathedral.",
+    "gaps": [
+      {
+        "id": "g1",
+        "accepted": [
+          "at"
+        ],
+        "hint": "clock time takes 'at'"
+      },
+      {
+        "id": "g2",
+        "accepted": [
+          "on"
+        ],
+        "hint": "a named part of a specific day takes 'on'"
+      },
+      {
+        "id": "g3",
+        "accepted": [
+          "in"
+        ],
+        "hint": "an enclosed space takes 'in'"
+      }
+    ],
+    "explanation": "Prepositions of time follow the pattern at + clock time, on + day/day-part, in + month/year/long period; place: in + enclosed space.",
+    "examples": [
+      {
+        "sentence": "at noon, on Monday morning, in 2026, in the hall"
+      }
+    ],
+    "hints": [
+      "6 p.m. is a point on the clock.",
+      "Friday evening = a part of a named day."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "word-001",
+    "title": "Inversion after 'Not only'",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "word_order"
+    ],
+    "cefr": "C1",
+    "difficulty": 5,
+    "estimated_seconds": 45,
+    "instruction": "Complete the inverted sentence with the correct auxiliary.",
+    "prompt": "Not only ___ the team win the heats, but it also set a new record.",
+    "accepted": [
+      "did"
+    ],
+    "hints": [
+      "A negative adverbial at the start triggers question-like word order.",
+      "Past simple with an auxiliary + base verb."
+    ],
+    "explanation": "After a fronted negative or limiting adverbial ('Not only', 'Never', 'Rarely'), the subject and auxiliary invert: 'Not only DID the team win ...'.",
+    "examples": [
+      {
+        "sentence": "Never have I seen such a close finish."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "word-002",
+    "title": "Embedded question word order",
+    "type": "sentence_ordering",
+    "category": "grammar",
+    "topics": [
+      "word_order",
+      "reported_speech"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 55,
+    "instruction": "Put the words in the correct order to form a sentence.",
+    "words": [
+      "can",
+      "you",
+      "tell",
+      "me",
+      "where",
+      "the",
+      "results",
+      "are"
+    ],
+    "answer": [
+      "can",
+      "you",
+      "tell",
+      "me",
+      "where",
+      "the",
+      "results",
+      "are"
+    ],
+    "explanation": "The embedded question keeps statement order: '...where the results ARE', not 'where ARE the results'.",
+    "examples": [
+      {
+        "sentence": "Do you know when the bus leaves?"
+      }
+    ],
+    "hints": [
+      "'Can you tell me' is the polite main question.",
+      "The where-clause follows with normal statement order."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "agr-001",
+    "title": "the number of vs a number of",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "agreement"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 40,
+    "instruction": "Write the correct present form of 'be'.",
+    "prompt": "The number of exchange students ___ higher than it was last year.",
+    "accepted": [
+      "is"
+    ],
+    "hints": [
+      "What is the head noun of the subject?",
+      "THE number (a single figure) takes a singular verb; A number of (= many) takes plural."
+    ],
+    "explanation": "'The number of X' is a singular subject (it names one figure), so 'is' is correct. Compare: 'A number of students ARE absent.'",
+    "examples": [
+      {
+        "sentence": "The number of errors was small. / A number of errors remain."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "agr-002",
+    "title": "Neither ... nor proximity agreement",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "agreement"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the most natural option in standard English.",
+    "prompt": "Neither the rector nor the students ___ satisfied with the decision.",
+    "options": [
+      "were",
+      "was",
+      "is",
+      "has been"
+    ],
+    "correct_answers": [
+      "were"
+    ],
+    "distractor_explanations": {
+      "was": "Singular would only fit if the nearest noun were singular ('nor the dean was ...').",
+      "is": "Present singular — wrong number for 'the students'.",
+      "has been": "Singular auxiliary again clashes with the nearest plural subject."
+    },
+    "hints": [
+      "With neither ... nor, the verb agrees with the CLOSEST noun.",
+      "Which noun is closer to the verb?"
+    ],
+    "explanation": "In neither ... nor constructions the verb agrees with the nearest noun: 'the students' is plural, so 'were satisfied'.",
+    "examples": [
+      {
+        "sentence": "Neither the teacher nor the pupils were ready."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  }
+]

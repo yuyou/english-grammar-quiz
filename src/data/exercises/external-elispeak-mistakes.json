@@ -1,0 +1,942 @@
+[
+  {
+    "title": "Common mistake: preposition",
+    "category": "grammar",
+    "topics": [
+      "prepositions"
+    ],
+    "cefr": "A2",
+    "difficulty": 1,
+    "estimated_seconds": 60,
+    "explanation": "Use 'interested in' before a noun or gerund.",
+    "examples": [
+      {
+        "sentence": "I am interested in improving my speaking.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-001",
+    "type": "error_correction",
+    "instruction": "There is one mistake in the sentence. Write the correct word for that mistake.",
+    "items": [
+      {
+        "text": "I am interested on improving my speaking.",
+        "corrected": "in"
+      }
+    ]
+  },
+  {
+    "title": "Common mistake: countability",
+    "category": "grammar",
+    "topics": [
+      "nouns_countability"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "'Advice' is uncountable in English, so do not use 'an' before it.",
+    "examples": [
+      {
+        "sentence": "I need some advice about my interview.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-002",
+    "type": "error_correction",
+    "instruction": "There is one mistake in the sentence. Write the correct word for that mistake.",
+    "items": [
+      {
+        "text": "I need an advice about my interview.",
+        "corrected": "some"
+      }
+    ]
+  },
+  {
+    "title": "Common mistake: verb pattern",
+    "category": "grammar",
+    "topics": [
+      "verb_patterns"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "After 'enjoy', use a gerund: enjoy doing something.",
+    "examples": [
+      {
+        "sentence": "I enjoy speaking with new people.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-003",
+    "type": "gap_fill",
+    "instruction": "Complete the corrected sentence with the missing word(s).",
+    "prompt": "I enjoy ___ with new people.",
+    "accepted": [
+      "speaking"
+    ]
+  },
+  {
+    "title": "Common mistake: question",
+    "category": "grammar",
+    "topics": [
+      "word_order"
+    ],
+    "cefr": "A2",
+    "difficulty": 1,
+    "estimated_seconds": 60,
+    "explanation": "Use auxiliary 'do' in present simple information questions.",
+    "examples": [
+      {
+        "sentence": "Where do you live now?",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-004",
+    "type": "gap_fill",
+    "instruction": "Complete the corrected sentence with the missing word(s).",
+    "prompt": "Where ___ you live now?",
+    "accepted": [
+      "do"
+    ]
+  },
+  {
+    "title": "Common mistake: preposition",
+    "category": "grammar",
+    "topics": [
+      "prepositions"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "Use 'arrive at' for specific places like airports, stations, and buildings.",
+    "examples": [
+      {
+        "sentence": "I arrived at the airport at 7.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-005",
+    "type": "gap_fill",
+    "instruction": "Complete the corrected sentence with the missing word(s).",
+    "prompt": "I arrived ___ the airport at 7.",
+    "accepted": [
+      "at"
+    ]
+  },
+  {
+    "title": "Common mistake: word choice",
+    "category": "vocabulary",
+    "topics": [
+      "confusing_words"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "Use 'take an exam' for doing the exam. Use 'pass an exam' only when the result is successful.",
+    "examples": [
+      {
+        "sentence": "I took an exam last Friday.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-006",
+    "type": "error_correction",
+    "instruction": "There is one mistake in the sentence. Write the correct word for that mistake.",
+    "items": [
+      {
+        "text": "I passed an exam last Friday.",
+        "corrected": "took"
+      }
+    ]
+  },
+  {
+    "title": "Common mistake: collocation",
+    "category": "vocabulary",
+    "topics": [
+      "collocations"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "'Pronunciation mistake' is a more natural collocation than 'mistake in the pronunciation'.",
+    "examples": [
+      {
+        "sentence": "I made a pronunciation mistake.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-007",
+    "type": "gap_fill",
+    "instruction": "Complete the corrected sentence with the missing word(s).",
+    "prompt": "I made a ___",
+    "accepted": [
+      "pronunciation mistake."
+    ]
+  },
+  {
+    "title": "Common mistake: tense",
+    "category": "grammar",
+    "topics": [
+      "tenses_past"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "Stative verbs like 'know' usually use simple tenses, not continuous tenses.",
+    "examples": [
+      {
+        "sentence": "I knew the answer, but I forgot it.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-008",
+    "type": "gap_fill",
+    "instruction": "Complete the corrected sentence with the missing word(s).",
+    "prompt": "I ___ the answer, but I forgot it.",
+    "accepted": [
+      "knew"
+    ]
+  },
+  {
+    "title": "Common mistake: preposition",
+    "category": "grammar",
+    "topics": [
+      "prepositions"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "The standard phrase is 'depend on'.",
+    "examples": [
+      {
+        "sentence": "It depends on the situation.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-009",
+    "type": "error_correction",
+    "instruction": "There is one mistake in the sentence. Write the correct word for that mistake.",
+    "items": [
+      {
+        "text": "It depends from the situation.",
+        "corrected": "on"
+      }
+    ]
+  },
+  {
+    "title": "Common mistake: word choice",
+    "category": "vocabulary",
+    "topics": [
+      "confusing_words"
+    ],
+    "cefr": "A2",
+    "difficulty": 1,
+    "estimated_seconds": 60,
+    "explanation": "Use 'to' plus the base verb to explain purpose.",
+    "examples": [
+      {
+        "sentence": "I am learning English to find a better job.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-010",
+    "type": "error_correction",
+    "instruction": "There is one mistake in the sentence. Write the correct word for that mistake.",
+    "items": [
+      {
+        "text": "I am learning English for find a better job.",
+        "corrected": "to"
+      }
+    ]
+  },
+  {
+    "title": "Common mistake: countability",
+    "category": "grammar",
+    "topics": [
+      "nouns_countability"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "'Homework' is uncountable, so it does not usually take a plural form.",
+    "examples": [
+      {
+        "sentence": "I have a lot of homework this week.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-011",
+    "type": "gap_fill",
+    "instruction": "Complete the corrected sentence with the missing word(s).",
+    "prompt": "I have ___ this week.",
+    "accepted": [
+      "a lot of homework"
+    ]
+  },
+  {
+    "title": "Common mistake: verb pattern",
+    "category": "grammar",
+    "topics": [
+      "verb_patterns"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 60,
+    "explanation": "In standard English, 'suggest' is not followed by object plus infinitive. Use 'suggest that...' or 'suggest doing...'.",
+    "examples": [
+      {
+        "sentence": "I suggested that he try another approach.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-012",
+    "type": "gap_fill",
+    "instruction": "Complete the corrected sentence with the missing word(s).",
+    "prompt": "I suggested ___ try another approach.",
+    "accepted": [
+      "that he"
+    ]
+  },
+  {
+    "title": "Common mistake: collocation",
+    "category": "vocabulary",
+    "topics": [
+      "collocations"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 60,
+    "explanation": "Use 'make a decision', not 'do a decision'.",
+    "examples": [
+      {
+        "sentence": "I made a decision after the interview.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-013",
+    "type": "error_correction",
+    "instruction": "There is one mistake in the sentence. Write the correct word for that mistake.",
+    "items": [
+      {
+        "text": "I did a decision after the interview.",
+        "corrected": "made"
+      }
+    ]
+  },
+  {
+    "title": "Common mistake: preposition",
+    "category": "grammar",
+    "topics": [
+      "prepositions"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "Use 'good at' before a noun or gerund.",
+    "examples": [
+      {
+        "sentence": "I am good at explaining technical things.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-014",
+    "type": "error_correction",
+    "instruction": "There is one mistake in the sentence. Write the correct word for that mistake.",
+    "items": [
+      {
+        "text": "I am good in explaining technical things.",
+        "corrected": "at"
+      }
+    ]
+  },
+  {
+    "title": "Common mistake: modal",
+    "category": "grammar",
+    "topics": [
+      "modals"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 60,
+    "explanation": "After 'should have', use the past participle form of the main verb.",
+    "examples": [
+      {
+        "sentence": "I should have gone earlier.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-015",
+    "type": "error_correction",
+    "instruction": "There is one mistake in the sentence. Write the correct word for that mistake.",
+    "items": [
+      {
+        "text": "I should have went earlier.",
+        "corrected": "gone"
+      }
+    ]
+  },
+  {
+    "title": "Common mistake: article",
+    "category": "grammar",
+    "topics": [
+      "articles"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "Use 'the office' when referring to a known workplace.",
+    "examples": [
+      {
+        "sentence": "I went to the office after lunch.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-016",
+    "type": "gap_fill",
+    "instruction": "Complete the corrected sentence with the missing word(s).",
+    "prompt": "I went to ___ office after lunch.",
+    "accepted": [
+      "the"
+    ]
+  },
+  {
+    "title": "Common mistake: pronoun",
+    "category": "grammar",
+    "topics": [
+      "pronouns"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "Use 'who' for people in defining relative clauses.",
+    "examples": [
+      {
+        "sentence": "This is the colleague who helped me.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-017",
+    "type": "error_correction",
+    "instruction": "There is one mistake in the sentence. Write the correct word for that mistake.",
+    "items": [
+      {
+        "text": "This is the colleague which helped me.",
+        "corrected": "who"
+      }
+    ]
+  },
+  {
+    "title": "Common mistake: article",
+    "category": "grammar",
+    "topics": [
+      "articles"
+    ],
+    "cefr": "A2",
+    "difficulty": 1,
+    "estimated_seconds": 60,
+    "explanation": "Use an article before a singular countable noun like 'museum'.",
+    "examples": [
+      {
+        "sentence": "I want to visit a museum this weekend.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-018",
+    "type": "gap_fill",
+    "instruction": "Complete the corrected sentence with the missing word(s).",
+    "prompt": "I want to visit ___ museum this weekend.",
+    "accepted": [
+      "a"
+    ]
+  },
+  {
+    "title": "Common mistake: preposition",
+    "category": "grammar",
+    "topics": [
+      "prepositions"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "The standard phrase is 'take care of', not 'take care about'.",
+    "examples": [
+      {
+        "sentence": "She takes care of her younger brother.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-019",
+    "type": "error_correction",
+    "instruction": "There is one mistake in the sentence. Write the correct word for that mistake.",
+    "items": [
+      {
+        "text": "She takes care about her younger brother.",
+        "corrected": "of"
+      }
+    ]
+  },
+  {
+    "title": "Common mistake: tense",
+    "category": "grammar",
+    "topics": [
+      "tenses_present"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "Use the present continuous for an action happening right now.",
+    "examples": [
+      {
+        "sentence": "Right now I am working on my master's project.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-020",
+    "type": "gap_fill",
+    "instruction": "Complete the corrected sentence with the missing word(s).",
+    "prompt": "Right now I ___ on my master's project.",
+    "accepted": [
+      "am working"
+    ]
+  },
+  {
+    "title": "Common mistake: verb pattern",
+    "category": "grammar",
+    "topics": [
+      "verb_patterns"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "Use 'would like to' plus the base verb.",
+    "examples": [
+      {
+        "sentence": "I would like to visit some towns near my city.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-021",
+    "type": "gap_fill",
+    "instruction": "Complete the corrected sentence with the missing word(s).",
+    "prompt": "I would like ___ visit some towns near my city.",
+    "accepted": [
+      "to"
+    ]
+  },
+  {
+    "title": "Common mistake: countability",
+    "category": "grammar",
+    "topics": [
+      "nouns_countability"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "'Vacation' is usually countable in this meaning, so use 'a vacation' for one break.",
+    "examples": [
+      {
+        "sentence": "I need a vacation after this month.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-022",
+    "type": "error_correction",
+    "instruction": "There is one mistake in the sentence. Write the correct word for that mistake.",
+    "items": [
+      {
+        "text": "I need some vacation after this month.",
+        "corrected": "a"
+      }
+    ]
+  },
+  {
+    "title": "Common mistake: word choice",
+    "category": "vocabulary",
+    "topics": [
+      "confusing_words"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "'Series' means TV shows. 'Cereal' is food you eat for breakfast.",
+    "examples": [
+      {
+        "sentence": "In the evening I like watching films or series.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-023",
+    "type": "error_correction",
+    "instruction": "There is one mistake in the sentence. Write the correct word for that mistake.",
+    "items": [
+      {
+        "text": "In the evening I like watching films or cereal.",
+        "corrected": "series."
+      }
+    ]
+  },
+  {
+    "title": "Common mistake: pronoun",
+    "category": "grammar",
+    "topics": [
+      "pronouns"
+    ],
+    "cefr": "A2",
+    "difficulty": 1,
+    "estimated_seconds": 60,
+    "explanation": "Use the subject pronoun 'they', not the object pronoun 'them', before the verb.",
+    "examples": [
+      {
+        "sentence": "What size are they?",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-024",
+    "type": "error_correction",
+    "instruction": "There is one mistake in the sentence. Write the correct word for that mistake.",
+    "items": [
+      {
+        "text": "What size are them?",
+        "corrected": "they?"
+      }
+    ]
+  },
+  {
+    "title": "Common mistake: preposition",
+    "category": "grammar",
+    "topics": [
+      "prepositions"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "Use 'full of', not 'full about'.",
+    "examples": [
+      {
+        "sentence": "My mind is full of future trips.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-025",
+    "type": "error_correction",
+    "instruction": "There is one mistake in the sentence. Write the correct word for that mistake.",
+    "items": [
+      {
+        "text": "My mind is full about future trips.",
+        "corrected": "of"
+      }
+    ]
+  },
+  {
+    "title": "Common mistake: tense",
+    "category": "grammar",
+    "topics": [
+      "tenses_present"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "explanation": "In present simple, add '-s' to the verb after a third-person singular subject like 'this change'.",
+    "examples": [
+      {
+        "sentence": "This change affects my whole life.",
+        "note": "Corrected sentence from the source dataset."
+      }
+    ],
+    "source": {
+      "kind": "imported",
+      "title": "Common English Mistakes (Elispeak)",
+      "url": "https://github.com/elispeak/elispeak-common-english-mistakes",
+      "licence": "MIT"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "id": "ext-cem-026",
+    "type": "error_correction",
+    "instruction": "There is one mistake in the sentence. Write the correct word for that mistake.",
+    "items": [
+      {
+        "text": "This change affect my whole life.",
+        "corrected": "affects"
+      }
+    ]
+  }
+]

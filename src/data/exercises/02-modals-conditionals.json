@@ -1,0 +1,630 @@
+[
+  {
+    "id": "modals-001",
+    "title": "must vs don't have to",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "modals"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 40,
+    "diagnostic": true,
+    "instruction": "Choose the correct option.",
+    "prompt": "Candidates ___ bring a dictionary; an ordinary dictionary is provided at every desk.",
+    "options": [
+      "don't have to",
+      "mustn't",
+      "can't",
+      "shouldn't"
+    ],
+    "correct_answers": [
+      "don't have to"
+    ],
+    "distractor_explanations": {
+      "mustn't": "'Mustn't' means prohibition — candidates would be forbidden from bringing one.",
+      "can't": "'Can't' says it is impossible or not permitted, not that it is unnecessary.",
+      "shouldn't": "'Shouldn't' advises against it, which changes the meaning of the instruction."
+    },
+    "hints": [
+      "Bringing a dictionary is allowed but not required.",
+      "Lack of obligation uses do not have to."
+    ],
+    "explanation": "'Don't have to' expresses absence of obligation. Contrast: 'must' = obligation, 'mustn't' = prohibition.",
+    "examples": [
+      {
+        "sentence": "You must show ID at the entrance, but you don't have to print your ticket."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "modals-002",
+    "title": "Modal perfect for deduction about the past",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "modals_perfect"
+    ],
+    "cefr": "B2",
+    "difficulty": 4,
+    "estimated_seconds": 45,
+    "instruction": "Complete the deduction about the past using a modal + have + past participle (the modal is given in brackets).",
+    "prompt": "The lights are off and the hall is empty — the audience ___ (go) home already.",
+    "accepted": [
+      "must have gone",
+      "must've gone"
+    ],
+    "hints": [
+      "You are almost certain about a past event.",
+      "Certainty about the past: must + have + past participle."
+    ],
+    "explanation": "A near-certain positive deduction about the past uses 'must have + past participle'. Negative certainty uses 'can't have + past participle'.",
+    "examples": [
+      {
+        "sentence": "She can't have missed the email — she read it yesterday."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "modals-003",
+    "title": "First conditional with unless",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "conditionals"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 40,
+    "instruction": "Put the verb in brackets into the correct form.",
+    "prompt": "Unless the applicants ___ (upload) the certificate today, their registration will not be confirmed.",
+    "accepted": [
+      "upload"
+    ],
+    "hints": [
+      "First conditional: if-clause in present, main clause with will.",
+      "'Unless' means 'if ... not' and the clause still takes a present form."
+    ],
+    "explanation": "After 'unless' (a negative if-clause), the verb stays in a present form with future meaning; the future marker 'will' belongs in the main clause.",
+    "examples": [
+      {
+        "sentence": "Unless we hurry, we'll miss the bus."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "modals-004",
+    "title": "Second conditional transformation",
+    "type": "sentence_transformation",
+    "category": "grammar",
+    "topics": [
+      "conditionals"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 60,
+    "instruction": "Rewrite the sentence using the word in brackets so the meaning stays the same. Do not use more than six words.",
+    "prompt": "I don't have a car, so I can't drive you to the station.",
+    "cue": "WERE",
+    "accepted": [
+      "if i had a car i could drive you to the station",
+      "if i had a car i would drive you to the station",
+      "were i to have a car i could drive you to the station"
+    ],
+    "explanation": "A present unreal situation takes the second conditional: If + past simple, would/could + infinitive. (The cue 'WERE' allows the formal inversion 'Were I to have a car'.)",
+    "examples": [
+      {
+        "sentence": "If I knew the answer, I would tell you."
+      }
+    ],
+    "hints": [
+      "The situation is unreal in the present.",
+      "Use If + past simple ... could/would ..."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "modals-005",
+    "title": "Third conditional gap",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "conditionals"
+    ],
+    "cefr": "B2",
+    "difficulty": 4,
+    "estimated_seconds": 45,
+    "diagnostic": true,
+    "instruction": "Put the verb in brackets into the correct form.",
+    "prompt": "If the crew had left an hour earlier, they ___ (avoid) the storm at sea.",
+    "accepted": [
+      "would have avoided",
+      "would've avoided",
+      "could have avoided",
+      "might have avoided"
+    ],
+    "accept_variants": [
+      "could've avoided",
+      "might've avoided"
+    ],
+    "hints": [
+      "Unreal past condition: if + past perfect ...",
+      "Main clause: would/could/might + have + past participle."
+    ],
+    "explanation": "The third conditional talks about an unreal past: If + past perfect, would/could/might + have + past participle.",
+    "examples": [
+      {
+        "sentence": "If I had studied harder, I would have passed."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "modals-006",
+    "title": "Mixed conditional transformation",
+    "type": "sentence_transformation",
+    "category": "grammar",
+    "topics": [
+      "conditionals_mixed"
+    ],
+    "cefr": "C1",
+    "difficulty": 5,
+    "estimated_seconds": 75,
+    "instruction": "Rewrite the two sentences as ONE conditional sentence starting with 'If'. Keep the meaning.",
+    "prompt": "Elsa never finished her medical degree. She is not working in a hospital today.",
+    "cue": null,
+    "accepted": [
+      "if elsa had finished her medical degree she would be working in a hospital today",
+      "if elsa had finished her medical degree, she would be working in a hospital today",
+      "if elsa had finished her medical degree she'd be working in a hospital today",
+      "if elsa had finished her medical degree, she'd be working in a hospital today",
+      "if elsa had finished her medical degree she would have been working in a hospital today",
+      "if elsa had finished her medical degree, she would have been working in a hospital today"
+    ],
+    "explanation": "A past condition with a present result mixes the third and second conditionals: If + past perfect ('had finished') + would + infinitive for the present result ('would be working ... today'). The purely third-conditional form ('would have been working') is also accepted as a reasonable reading.",
+    "examples": [
+      {
+        "sentence": "If he had taken the job, he would live in Oslo now."
+      }
+    ],
+    "hints": [
+      "The condition is in the past; the result is now.",
+      "Mix had + past participle with a present-time result."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "modals-007",
+    "title": "Modal perfect of criticism",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "modals_perfect"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 40,
+    "instruction": "Complete the gap with a modal perfect (modal + have + past participle). The verb in brackets is the main verb.",
+    "prompt": "You ___ (tell) me the deadline had changed — I found out from a friend!",
+    "accepted": [
+      "should have told",
+      "should've told",
+      "ought to have told",
+      "ought to've told"
+    ],
+    "hints": [
+      "Something was a good idea in the past but did not happen.",
+      "should + have + past participle expresses past regret or criticism."
+    ],
+    "explanation": "'Should have + past participle' says the past action was desirable but did not happen — here it reproaches the listener.",
+    "examples": [
+      {
+        "sentence": "I shouldn't have stayed up so late before the exam."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "modals-008",
+    "title": "might / could / can't for speculation",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "modals"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 40,
+    "instruction": "Choose the option that expresses near certainty based on the evidence.",
+    "prompt": "The winner ___ be the exchange student from Turku — she's the only one who answered every question.",
+    "options": [
+      "can't",
+      "must",
+      "needn't",
+      "daren't"
+    ],
+    "correct_answers": [
+      "must"
+    ],
+    "distractor_explanations": {
+      "can't": "'Can't' expresses certainty that something is NOT true — the opposite reading here.",
+      "needn't": "'Needn't' is about absence of obligation, not speculation.",
+      "daren't": "'Daren't' is about not daring, not about likelihood."
+    },
+    "hints": [
+      "The evidence ('the only one...') points to a strong positive conclusion.",
+      "Positive near-certainty uses must."
+    ],
+    "explanation": "Positive near-certainty: 'must be'. Its partner for negative near-certainty is 'can't be'. Re-read the evidence before choosing.",
+    "examples": [
+      {
+        "sentence": "That can't be Ville — he's in Rovaniemi this week."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "modals-009",
+    "title": "as if + past subjunctive",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "conditionals"
+    ],
+    "cefr": "C1",
+    "difficulty": 4,
+    "estimated_seconds": 40,
+    "instruction": "Put the verb in brackets into the correct form.",
+    "prompt": "The new chair talks as if he ___ (be) the only expert in the room.",
+    "accepted": [
+      "were",
+      "was"
+    ],
+    "accept_variants": [
+      "were",
+      "was"
+    ],
+    "hints": [
+      "'As if' introduces an unreal comparison.",
+      "After 'as if', the past subjunctive 'were' is standard in formal writing; 'was' is accepted informally."
+    ],
+    "explanation": "Unreal comparisons with 'as if / as though' take a past form; 'were' is the formal subjunctive ('as if he were'), while 'was' is common in informal speech. For exam-level writing, prefer 'were'.",
+    "examples": [
+      {
+        "sentence": "She acts as if she were in charge."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "modals-010",
+    "title": "must + infinitive error",
+    "type": "error_correction",
+    "category": "grammar",
+    "topics": [
+      "modals",
+      "error_identification"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 35,
+    "instruction": "Find the single grammatical error and write the correct word that should replace it.",
+    "items": [
+      {
+        "text": "You don't has to print the ticket at home.",
+        "corrected": "have"
+      }
+    ],
+    "explanation": "After 'don't', the main verb is the base form: 'You don't have to print ...'. 'Has' clashes with the auxiliary 'don't'.",
+    "examples": [
+      {
+        "sentence": "You should arrive early, not should to arrive."
+      }
+    ],
+    "hints": [
+      "Look at what follows the modal verb.",
+      "Modals take the bare infinitive."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "modals-011",
+    "title": "Modal function matching",
+    "type": "matching",
+    "category": "grammar",
+    "topics": [
+      "modals"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "instruction": "Match each sentence to the function it expresses.",
+    "pairs": [
+      {
+        "left": "You must not photograph the exam paper.",
+        "right": "prohibition"
+      },
+      {
+        "left": "You needn't reprint the ticket.",
+        "right": "absence of obligation"
+      },
+      {
+        "left": "You should sleep well before the exam.",
+        "right": "advice"
+      },
+      {
+        "left": "It might snow during the matriculation sitting.",
+        "right": "possibility"
+      }
+    ],
+    "explanation": "must not = prohibition; needn't = no obligation; should = advice; might = possibility.",
+    "examples": [
+      {
+        "sentence": "must = obligation; mustn't = prohibition; don't have to = no obligation"
+      }
+    ],
+    "hints": [
+      "Ask what the speaker is doing: forbidding, advising, estimating likelihood?",
+      "needn't does not forbid — it removes necessity."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "modals-012",
+    "title": "needn't have vs didn't need to",
+    "type": "sentence_transformation",
+    "category": "grammar",
+    "topics": [
+      "modals_perfect"
+    ],
+    "cefr": "C1",
+    "difficulty": 5,
+    "estimated_seconds": 75,
+    "diagnostic": true,
+    "instruction": "Rewrite using the word in brackets (2–5 words total) so the meaning stays 'he waited, but that wait was unnecessary'.",
+    "prompt": "It was unnecessary for him to wait outside the office for an hour (and he did wait).",
+    "cue": "NEEDN'T",
+    "accepted": [
+      "he needn't have waited",
+      "he neednt have waited",
+      "he needn't have waited"
+    ],
+    "explanation": "'Needn't have + past participle' = an unnecessary action that WAS performed. Compare 'didn't need to' = it was not necessary (and normally was not done).",
+    "examples": [
+      {
+        "sentence": "I needn't have rushed — the results come next week anyway."
+      }
+    ],
+    "hints": [
+      "The action actually happened.",
+      "needn't have + past participle describes an unnecessary action that was performed."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "modals-013",
+    "title": "provided that / as long as",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "conditionals",
+      "conjunctions_linking"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that does NOT fit the gap.",
+    "prompt": "The club will lend you the kayak ___ you leave your ID at the desk.",
+    "options": [
+      "unless",
+      "provided that",
+      "as long as",
+      "on condition that"
+    ],
+    "correct_answers": [
+      "unless"
+    ],
+    "distractor_explanations": {
+      "provided that": "Means 'only if' — it fits perfectly.",
+      "as long as": "Means 'on the condition that' — it fits.",
+      "on condition that": "Explicit condition — it fits."
+    },
+    "hints": [
+      "The ID requirement is a POSITIVE condition for borrowing.",
+      "'Unless' introduces the condition under which something will NOT happen."
+    ],
+    "explanation": "'Unless' = 'if not'. The sentence states a condition FOR the loan, so unless reverses the logic; 'provided that / as long as / on condition that' all fit.",
+    "examples": [
+      {
+        "sentence": "You can borrow it unless you forgot your ID at home."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "modals-014",
+    "title": "Why 'will' is wrong in a first conditional if-clause",
+    "type": "short_explanation",
+    "category": "grammar",
+    "topics": [
+      "conditionals",
+      "error_identification"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "instruction": "Explain in one or two sentences why this is incorrect: \"If the results will come early, we will celebrate.\"",
+    "prompt": "If the results will come early, we will celebrate.",
+    "accepted_keyword_sets": [
+      [
+        "if clause",
+        "present"
+      ],
+      [
+        "if-clause",
+        "present"
+      ],
+      [
+        "if",
+        "will",
+        "present"
+      ]
+    ],
+    "model_answer": "In a first conditional, 'will' belongs only in the main clause; the if-clause takes a present form: 'If the results come early, we will celebrate.'",
+    "explanation": "The if-clause of a first conditional uses a present form even though the meaning is future. 'Will' appears only in the result clause.",
+    "examples": [
+      {
+        "sentence": "If it rains, we'll stay in."
+      }
+    ],
+    "hints": [
+      "Which clause carries 'will'?",
+      "One 'will' is enough for future meaning."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  }
+]

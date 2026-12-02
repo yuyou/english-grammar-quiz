@@ -1,0 +1,871 @@
+[
+  {
+    "id": "tenses-001",
+    "title": "State verb vs continuous",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_present"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 40,
+    "diagnostic": true,
+    "instruction": "Choose the most natural option for the gap.",
+    "prompt": "I ___ what the columnist means, but I still disagree with her conclusion.",
+    "options": [
+      "understand",
+      "am understanding",
+      "understanding",
+      "do understand"
+    ],
+    "correct_answers": [
+      "understand"
+    ],
+    "distractor_explanations": {
+      "am understanding": "'Understand' is a state verb; we do not normally use state verbs in the continuous.",
+      "understanding": "A bare -ing form cannot be the main verb of this clause.",
+      "do understand": "'Do understand' is possible only for emphasis or contrast, not in a neutral statement."
+    },
+    "hints": [
+      "Think about whether this verb describes an action or a state.",
+      "State verbs (know, understand, believe) usually take the simple form."
+    ],
+    "explanation": "State verbs such as understand, know and believe describe a state, not an activity, so they normally appear in the simple present: 'I understand'.",
+    "examples": [
+      {
+        "sentence": "She knows the answer.",
+        "note": "not 'is knowing'"
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-002",
+    "title": "Past simple vs past continuous with while",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "tenses_past"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 35,
+    "instruction": "Put the verb in brackets into the correct form.",
+    "prompt": "While she ___ (read) the instructions, the power went out.",
+    "accepted": [
+      "was reading"
+    ],
+    "accept_variants": [
+      "was reading"
+    ],
+    "hints": [
+      "One action was in progress when another interrupted it.",
+      "The longer background action takes was/were + -ing."
+    ],
+    "explanation": "The past continuous describes the longer action in progress (reading) when a shorter past simple event interrupts it (the power went out).",
+    "examples": [
+      {
+        "sentence": "While we were waiting, the results were announced."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-003",
+    "title": "Present perfect vs past simple with ago",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect",
+      "tenses_past"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 40,
+    "diagnostic": true,
+    "instruction": "Choose the correct option.",
+    "prompt": "Aino ___ to Espoo two years ago and has lived there ever since.",
+    "options": [
+      "moved",
+      "has moved",
+      "moves",
+      "was moving"
+    ],
+    "correct_answers": [
+      "moved"
+    ],
+    "distractor_explanations": {
+      "has moved": "Present perfect cannot be used with a finished time expression such as 'two years ago'.",
+      "moves": "Present simple does not describe a completed past event.",
+      "was moving": "Past continuous suggests an action in progress, not a completed move."
+    },
+    "hints": [
+      "Look for a finished time expression.",
+      "'Two years ago' fixes the event in finished past time."
+    ],
+    "explanation": "A finished time expression ('two years ago') requires the past simple. The present perfect in 'has lived' then correctly links the result to the present.",
+    "examples": [
+      {
+        "sentence": "I graduated in 2024.",
+        "note": "not 'have graduated in 2024'"
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-004",
+    "title": "Past perfect before a past event",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect",
+      "tense_sequence"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 40,
+    "instruction": "Put the verb in brackets into the correct form.",
+    "prompt": "By the time the volunteers arrived, the organisers ___ (already / set up) the tents.",
+    "accepted": [
+      "had already set up"
+    ],
+    "accept_variants": [
+      "had already set up",
+      "had already set-up"
+    ],
+    "hints": [
+      "Which action happened first?",
+      "The earlier of two past actions takes had + past participle."
+    ],
+    "explanation": "The tents were set up before the volunteers arrived: the earlier past action takes the past perfect ('had already set up').",
+    "examples": [
+      {
+        "sentence": "The film had already started when we reached the cinema."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-005",
+    "title": "will vs going to",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_future"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 40,
+    "diagnostic": true,
+    "instruction": "Choose the most natural option.",
+    "prompt": "Look at those dark clouds — it ___ rain before the festival ends.",
+    "options": [
+      "is going to",
+      "will going to",
+      "would",
+      "is due"
+    ],
+    "correct_answers": [
+      "is going to"
+    ],
+    "distractor_explanations": {
+      "will going to": "'Will' and 'going to' cannot be combined this way.",
+      "would": "'Would' belongs to hypothetical or reported contexts, not a present-based prediction.",
+      "is due": "'Is due' needs an infinitive ('is due to rain') and is used for schedules, not cloud-based predictions."
+    },
+    "hints": [
+      "The prediction is based on present evidence you can see now.",
+      "Evidence-based predictions use be going to."
+    ],
+    "explanation": "We use 'be going to' for predictions based on present, visible evidence (dark clouds). 'Will' is used for neutral predictions or decisions made at the moment of speaking.",
+    "examples": [
+      {
+        "sentence": "Careful! You're going to drop that tray."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-006",
+    "title": "Future perfect with by + time",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "tenses_future"
+    ],
+    "cefr": "B2",
+    "difficulty": 4,
+    "estimated_seconds": 45,
+    "instruction": "Put the verb in brackets into the correct form.",
+    "prompt": "By next December, the research team ___ (complete) the first phase of the project.",
+    "accepted": [
+      "will have completed"
+    ],
+    "hints": [
+      "'By + future time' points to completion before that time.",
+      "Use will + have + past participle."
+    ],
+    "explanation": "'By + future time reference' calls for the future perfect: the action will be finished before the stated future moment.",
+    "examples": [
+      {
+        "sentence": "By 6 p.m. we will have finished the exhibition."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-007",
+    "title": "Future meaning in time clauses",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "tenses_future",
+      "clauses_adverbial"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 40,
+    "instruction": "Put the verb in brackets into the correct form.",
+    "prompt": "As soon as the applicants ___ (submit) the form, the system assigns them a slot.",
+    "accepted": [
+      "submit"
+    ],
+    "hints": [
+      "What tense follows 'as soon as' for future meaning?",
+      "Time clauses take a present form, not will."
+    ],
+    "explanation": "In time clauses (after as soon as, when, until, once), English uses a present form with future meaning — not 'will'.",
+    "examples": [
+      {
+        "sentence": "I'll call you when the train arrives.",
+        "note": "not 'when the train will arrive'"
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-008",
+    "title": "Sequence of tenses in reported narrative",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tense_sequence"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "diagnostic": true,
+    "instruction": "Choose the correct option.",
+    "prompt": "The report stated that visitor numbers ___ sharply during the previous decade.",
+    "options": [
+      "had risen",
+      "have risen",
+      "rise",
+      "were rising"
+    ],
+    "correct_answers": [
+      "had risen"
+    ],
+    "distractor_explanations": {
+      "have risen": "Present perfect is not anchored to the past reporting verb 'stated'.",
+      "rise": "Present simple ignores the past reporting frame.",
+      "were rising": "Past continuous would describe an in-progress rise, but 'during the previous decade' needs the completed earlier action."
+    },
+    "hints": [
+      "The reporting verb 'stated' is in the past.",
+      "The rise happened before that past statement."
+    ],
+    "explanation": "The rise happened before the past act of reporting, so the past perfect 'had risen' marks the earlier event.",
+    "examples": [
+      {
+        "sentence": "She realised someone had used her computer."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-009",
+    "title": "used to vs would for past states",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_past"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that CANNOT be used to complete the sentence: \"When we were students, the campus library ___ open all night at term end.\"",
+    "prompt": "When we were students, the campus library ___ open all night at term end.",
+    "options": [
+      "would be",
+      "used to be",
+      "was",
+      "had been"
+    ],
+    "correct_answers": [
+      "would be"
+    ],
+    "distractor_explanations": {
+      "used to be": "'Used to' works for past states as well as past habits.",
+      "was": "The simple past states the past situation directly.",
+      "had been": "Past perfect is possible in a narrative that looks back from a later point."
+    },
+    "hints": [
+      "'Be open all night' describes a state, not a repeated action.",
+      "'Would' for past time refers only to repeated actions, never to states."
+    ],
+    "explanation": "'Would' can describe repeated past actions in a reminiscing narrative ('We would walk to school'), but not past states. For a standing situation like 'open all night', use 'used to be', 'was' or 'had been'.",
+    "examples": [
+      {
+        "sentence": "We would walk to school every morning.",
+        "note": "repeated action — 'would' OK"
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "needs_human_review",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  {
+    "id": "tenses-010",
+    "title": "Word order in a present perfect question",
+    "type": "sentence_ordering",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect",
+      "word_order"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 50,
+    "instruction": "Put the words in the correct order to form a question.",
+    "words": [
+      "long",
+      "have",
+      "lived",
+      "you",
+      "how",
+      "Turku",
+      "in"
+    ],
+    "answer": [
+      "how",
+      "long",
+      "have",
+      "you",
+      "lived",
+      "in",
+      "Turku"
+    ],
+    "explanation": "Question order: question phrase ('how long') + auxiliary 'have' + subject 'you' + main verb + place.",
+    "examples": [
+      {
+        "sentence": "How long have you studied English?"
+      }
+    ],
+    "hints": [
+      "The question phrase comes first.",
+      "Then the auxiliary before the subject."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-011",
+    "title": "for / since / ago matching",
+    "type": "matching",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 60,
+    "instruction": "Match each time expression to the sentence that uses it correctly.",
+    "pairs": [
+      {
+        "left": "for",
+        "right": "We have known each other for ten years."
+      },
+      {
+        "left": "since",
+        "right": "She has worked at the library since March."
+      },
+      {
+        "left": "ago",
+        "right": "They met at a course two years ago."
+      },
+      {
+        "left": "during",
+        "right": "He made several contacts during the conference."
+      }
+    ],
+    "explanation": "'For' + period, 'since' + starting point, 'ago' + past simple with a point before now, 'during' + when something happened within an event.",
+    "examples": [
+      {
+        "sentence": "I've lived here since 2015 / for eight years."
+      }
+    ],
+    "hints": [
+      "Which expression needs a period, which a starting point?",
+      "Match the grammar pattern each expression requires."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-012",
+    "title": "Past perfect in a by-the-time clause",
+    "type": "error_correction",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect",
+      "tense_sequence",
+      "error_identification"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 40,
+    "instruction": "Find the single grammatical error and write the correct word that should replace it.",
+    "items": [
+      {
+        "text": "By the time we reached the station, the train already has left.",
+        "corrected": "had"
+      }
+    ],
+    "accept_variants": {
+      "had": [
+        "had"
+      ]
+    },
+    "explanation": "An event completed before another past moment takes the past perfect: 'the train had already left'.",
+    "examples": [
+      {
+        "sentence": "By 9 a.m. the queue had formed outside the hall."
+      }
+    ],
+    "hints": [
+      "Two past events: which finished first?",
+      "The earlier one needs had + past participle."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-013",
+    "title": "Present perfect continuous vs simple",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the most natural option.",
+    "prompt": "The committee ___ the proposal for three hours and has not reached a decision yet.",
+    "options": [
+      "has been discussing",
+      "has discussed",
+      "is discussing",
+      "discussed"
+    ],
+    "correct_answers": [
+      "has been discussing"
+    ],
+    "distractor_explanations": {
+      "has discussed": "Present perfect simple presents the activity as complete, which clashes with 'not reached a decision yet'.",
+      "is discussing": "Present continuous does not carry the duration up to now.",
+      "discussed": "Past simple cuts the link to the present result."
+    },
+    "hints": [
+      "The activity started in the past and is still unfinished now.",
+      "Duration + unfinished = present perfect continuous."
+    ],
+    "explanation": "The present perfect continuous stresses an activity continuing up to the present, especially when it is still unfinished ('has been discussing ... not reached a decision yet').",
+    "examples": [
+      {
+        "sentence": "I've been writing essays all morning."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-014",
+    "title": "There is / there have been agreement",
+    "type": "error_correction",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect",
+      "agreement",
+      "error_identification"
+    ],
+    "cefr": "B1",
+    "difficulty": 2,
+    "estimated_seconds": 35,
+    "instruction": "Find the single grammatical error and write the correct word that should replace it.",
+    "items": [
+      {
+        "text": "There has been many changes to the timetable this autumn.",
+        "corrected": "have"
+      }
+    ],
+    "explanation": "'Many changes' is plural, so the correct form is 'there have been'.",
+    "examples": [
+      {
+        "sentence": "There have been several complaints about the noise."
+      }
+    ],
+    "hints": [
+      "Find the real subject after 'there'.",
+      "Plural subject → plural verb."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-015",
+    "title": "Narrative tenses in a story",
+    "type": "multi_gap_fill",
+    "category": "grammar",
+    "topics": [
+      "tenses_past",
+      "tenses_perfect",
+      "tense_sequence"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 90,
+    "instruction": "Complete the passage. Write one word or verb form in each gap.",
+    "passage": "When Mia opened the results portal, her hands were shaking. She (1) {g1} (wait) for this moment for weeks. Although she (2) {g2} (prepare) carefully, she still felt nervous. She (3) {g3} (write) three practice essays every week all spring, and now it was time to find out how well she (4) {g4} (do).",
+    "gaps": [
+      {
+        "id": "g1",
+        "accepted": [
+          "had been waiting",
+          "had waited"
+        ],
+        "hint": "before the opening moment"
+      },
+      {
+        "id": "g2",
+        "accepted": [
+          "had prepared"
+        ],
+        "hint": "earlier than the narrative present"
+      },
+      {
+        "id": "g3",
+        "accepted": [
+          "had been writing",
+          "had written"
+        ],
+        "hint": "duration up to that point"
+      },
+      {
+        "id": "g4",
+        "accepted": [
+          "had done"
+        ],
+        "hint": "the result before 'now' in the story"
+      }
+    ],
+    "explanation": "A past narrative uses past perfect forms for events and durations that came before the main past moment. Simple forms anchored to the story's 'now' are also possible in some slots, which is why several gaps allow two answers.",
+    "examples": [
+      {
+        "sentence": "He realised he had left his keys at home."
+      }
+    ],
+    "hints": [
+      "The whole passage is set in the past.",
+      "Events before the main past moment shift one tense back."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-016",
+    "title": "Future forms compared",
+    "type": "multiple_choice",
+    "category": "grammar",
+    "topics": [
+      "tenses_future"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 45,
+    "instruction": "Choose the option that expresses a planned arrangement.",
+    "prompt": "Which sentence shows a fixed arrangement?",
+    "options": [
+      "We're meeting the exchange group at nine.",
+      "It will probably rain tomorrow.",
+      "The lecture will start soon.",
+      "I'll see what I can do."
+    ],
+    "correct_answers": [
+      "We're meeting the exchange group at nine."
+    ],
+    "distractor_explanations": {
+      "It will probably rain tomorrow.": "A prediction with 'will probably', not an arrangement.",
+      "The lecture will start soon.": "A neutral 'will' prediction about what is about to happen.",
+      "I'll see what I can do.": "A decision made at the moment of speaking."
+    },
+    "hints": [
+      "Arrangements have an agreed time and are usually personal plans.",
+      "The present continuous can express fixed future arrangements."
+    ],
+    "explanation": "The present continuous ('We're meeting ... at nine') signals a fixed future arrangement with an agreed time. 'Will' expresses predictions, instant decisions or promises.",
+    "examples": [
+      {
+        "sentence": "They're flying to Helsinki on Thursday."
+      }
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-017",
+    "title": "for vs since",
+    "type": "gap_fill",
+    "category": "grammar",
+    "topics": [
+      "tenses_perfect"
+    ],
+    "cefr": "B1",
+    "difficulty": 1,
+    "estimated_seconds": 25,
+    "instruction": "Write 'for' or 'since' in the gap.",
+    "prompt": "The reading group has met once a month ___ 2019.",
+    "accepted": [
+      "since"
+    ],
+    "accept_variants": [
+      "since"
+    ],
+    "explanation": "'Since' + starting point (2019); 'for' + a length of time (six years).",
+    "examples": [
+      {
+        "sentence": "since Monday / for six months"
+      }
+    ],
+    "hints": [
+      "Is 2019 a point or a length?",
+      "Starting points take 'since'."
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  },
+  {
+    "id": "tenses-018",
+    "title": "Why 'will' is wrong in a time clause",
+    "type": "short_explanation",
+    "category": "grammar",
+    "topics": [
+      "tenses_future",
+      "clauses_adverbial",
+      "error_identification"
+    ],
+    "cefr": "B2",
+    "difficulty": 3,
+    "estimated_seconds": 60,
+    "instruction": "In one or two sentences, explain why this sentence is incorrect: \"I will tell you when I will know the results.\"",
+    "prompt": "I will tell you when I will know the results.",
+    "accepted_keyword_sets": [
+      [
+        "time clause",
+        "present"
+      ],
+      [
+        "when",
+        "present"
+      ],
+      [
+        "time clause",
+        "future"
+      ]
+    ],
+    "model_answer": "After 'when' in a future time clause we use a present form, not 'will': 'I will tell you when I know the results.' Future meaning is already carried by the main clause.",
+    "explanation": "Time clauses introduced by when/after/as soon as etc. take present forms with future meaning. This is a very common L1 interference error.",
+    "examples": [
+      {
+        "sentence": "Call me as soon as you arrive."
+      }
+    ],
+    "hints": [
+      "Find the two clauses.",
+      "Which clause already carries future meaning?"
+    ],
+    "source": {
+      "kind": "original",
+      "title": "Original item — English Grammar Challenge",
+      "url": null,
+      "licence": "Original project content (CC BY 4.0)"
+    },
+    "review": {
+      "status": "ai_reviewed",
+      "reviewer": "agent",
+      "reviewed_at": "2026-12-01"
+    }
+  }
+]

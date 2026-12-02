@@ -13,7 +13,7 @@ export type ExerciseFormat =
   | 'short_explanation';
 
 export interface SourceMeta {
-  kind: 'original' | 'linked';
+  kind: 'original' | 'linked' | 'imported';
   title: string;
   url: string | null;
   licence: string;
