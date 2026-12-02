@@ -93,8 +93,16 @@ export function ProfileProvider({ children }: { children: React.ReactNode }) {
     signedIn: user !== null,
     signOut: () => {
       pushNow();
-      void api('/api/logout', { method: 'POST' });
-      location.href = '/';
+      // The logout POST must survive and complete before the full reload of
+      // '/': otherwise the unload cancels it (or the navigation races the
+      // Set-Cookie) and the server still sees the session cookie, so '/'
+      // serves the signed-in SPA instead of the sign-in page.
+      const go = () => { location.href = '/'; };
+      const safety = window.setTimeout(go, 2000);
+      api('/api/logout', { method: 'POST', keepalive: true }).finally(() => {
+        window.clearTimeout(safety);
+        go();
+      });
     },
   };
   return <ProfileCtx.Provider value={value}>{children}</ProfileCtx.Provider>;
