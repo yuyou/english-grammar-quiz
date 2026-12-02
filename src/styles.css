@@ -106,6 +106,20 @@ h1 { font-size: 1.55rem; } h2 { font-size: 1.2rem; } h3 { font-size: 1.05rem; ma
 .opts label { display: flex; gap: 10px; align-items: center; cursor: pointer; }
 .opts .sel { border-color: var(--brand); background: #eef4ff; }
 
+/* Answer choices in the Player: one option per row, full-width tap targets. */
+.choices { display: grid; gap: 8px; margin: 12px 0; }
+.choice {
+  display: flex; align-items: center; gap: 10px; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px;
+  min-height: 48px; background: #fff;
+}
+.choice:hover { border-color: var(--brand); background: #f7f9fd; }
+.choice.sel { border-color: var(--brand); background: #eef4ff; }
+.choice input { accent-color: var(--brand); width: 18px; height: 18px; flex: none; }
+.choice:has(input:focus-visible) { outline: 3px solid #9db9ff; outline-offset: 1px; }
+.choice:has(input:disabled) { opacity: 0.55; cursor: default; }
+.choice:has(input:disabled):hover { border-color: var(--line); background: #fff; }
+
 .seq { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; min-height: 42px; margin: 10px 0; }
 .seq li { border: 1px dashed var(--brand); background: #eef4ff; border-radius: 8px; padding: 6px 10px; }
 .words { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
