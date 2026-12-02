@@ -1,0 +1,74 @@
+import { Fragment } from 'react';
+import { useProfile } from './state';
+import { Link, navigate, useRoute } from '../lib/router';
+import { Landing } from '../pages/Landing';
+import { Onboarding } from '../pages/Onboarding';
+import { Diagnostic } from '../pages/Diagnostic';
+import { Dashboard } from '../pages/Dashboard';
+import { DayPage } from '../pages/DayPage';
+import { Library } from '../pages/Library';
+import { TopicPractice } from '../pages/TopicPractice';
+import { LessonPage } from '../pages/LessonPage';
+import { Review } from '../pages/Review';
+import { Progress } from '../pages/Progress';
+import { MockExam } from '../pages/MockExam';
+import { Settings } from '../pages/Settings';
+
+function routeContent(path: string, segments: string[], onboarded: boolean) {
+  if (segments.length === 0) return onboarded ? <Dashboard /> : <Landing />;
+  switch (segments[0]) {
+    case 'onboarding': return <Onboarding />;
+    case 'diagnostic': return <Diagnostic />;
+    case 'library': return <Library />;
+    case 'day': return <DayPage dayNumber={Number(segments[1])} />;
+    case 'topic': return <TopicPractice topic={segments[1] ?? ''} />;
+    case 'lesson': return <LessonPage topic={segments[1] ?? ''} />;
+    case 'review': return <Review />;
+    case 'progress': return <Progress />;
+    case 'mock': return <MockExam />;
+    case 'final': return <MockExam final />;
+    case 'settings': return <Settings />;
+    default:
+      void path;
+      return <p>Page not found. <button type="button" className="btn" onClick={() => navigate('/')}>Home</button></p>;
+  }
+}
+
+export function App() {
+  const { p, user, signOut } = useProfile();
+  const { path, segments } = useRoute();
+  const needOnboarding = !p.onboarded && segments[0] !== 'onboarding' && segments.length > 0;
+
+  return (
+    <div className="app">
+      <header className="topbar">
+        <button type="button" className="brand" onClick={() => navigate('/')}>
+          <span className="logo">EG</span> English Grammar Challenge
+        </button>
+        {p.onboarded && (
+          <nav aria-label="Main" className="mainnav">
+            <Link to="/">Dashboard</Link>
+            <Link to="/review">Review</Link>
+            <Link to="/library">Library</Link>
+            <Link to="/progress">Progress</Link>
+            <Link to="/settings">Settings</Link>
+          </nav>
+        )}
+        {user && (
+          <span className="whoami">
+            {user}
+            <button type="button" className="btn small" onClick={signOut}>Sign out</button>
+          </span>
+        )}
+      </header>
+      <main className="page">
+        {needOnboarding
+          ? <Landing />
+          : <Fragment key={path}>{routeContent(path, segments, p.onboarded)}</Fragment>}
+      </main>
+      <footer className="foot">
+        <p>Original practice content inspired by Finnish matriculation English task types · progress stays on your device.</p>
+      </footer>
+    </div>
+  );
+}

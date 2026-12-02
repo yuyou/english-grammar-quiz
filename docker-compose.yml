@@ -1,0 +1,16 @@
+services:
+  english:
+    build: .
+    image: english-grammar-challenge:latest
+    container_name: english-challenge
+    # host daemon defaults to the nvidia runtime, whose binary is missing;
+    # this app needs no GPU, so pin the stock OCI runtime.
+    runtime: runc
+    ports:
+      - "4173:8090"
+    volumes:
+      - english-data:/data
+    restart: unless-stopped
+
+volumes:
+  english-data:
