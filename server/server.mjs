@@ -338,6 +338,65 @@ const server = createServer(async (req, res) => {
       return;
     }
   }
+  // ------------------------------------------------ admin endpoints
+  if (path === '/api/admin/users' || path.startsWith('/api/admin/users/')) {
+    if (!user) { send(res, 401, { error: 'Not signed in.' }); return; }
+    if (user.role !== 'admin') { send(res, 403, { error: 'Admin only.' }); return; }
+
+    const m = path.match(/^\/api\/admin\/users\/(\d+)(?:\/(role|password))?$/);
+    const targetId = m ? Number(m[1]) : null;
+    const action = m?.[2] || '';
+    if (targetId !== null && !db.prepare('SELECT id FROM users WHERE id = ?').get(targetId)) {
+      send(res, 404, { error: 'No such user.' }); return;
+    }
+
+    if (path === '/api/admin/users' && method === 'GET') {
+      send(res, 200, { users: db.prepare('SELECT id, username, role, created_at, last_seen FROM users ORDER BY id').all() });
+      return;
+    }
+    if (path === '/api/admin/users' && method === 'POST') {
+      let body;
+      try { body = await readJson(req); } catch { send(res, 400, { error: 'Invalid JSON.' }); return; }
+      const username = String(body.username || '').trim().toLowerCase();
+      const password = String(body.password || '');
+      const role = body.role === 'admin' ? 'admin' : 'user';
+      if (!/^[a-z0-9_.-]{3,32}$/.test(username)) { send(res, 400, { error: 'Username must be 3-32 chars: letters, digits, _ . -' }); return; }
+      if (password.length < 8 || password.length > 128) { send(res, 400, { error: 'Password must be 8-128 characters.' }); return; }
+      if (db.prepare('SELECT id FROM users WHERE username = ?').get(username)) { send(res, 409, { error: 'That username is taken.' }); return; }
+      const info = db.prepare('INSERT INTO users (username, pass_hash, created_at, role, last_seen) VALUES (?, ?, ?, ?, ?)')
+        .run(username, hashPassword(password), new Date().toISOString(), role, null);
+      send(res, 200, { id: Number(info.lastInsertRowid), username, role });
+      return;
+    }
+    if (m && action === 'role' && method === 'POST') {
+      let body;
+      try { body = await readJson(req); } catch { send(res, 400, { error: 'Invalid JSON.' }); return; }
+      const role = body.role === 'admin' ? 'admin' : 'user';
+      if (targetId === user.id && role !== 'admin') { send(res, 400, { error: "You can't remove your own admin role." }); return; }
+      db.prepare('UPDATE users SET role = ? WHERE id = ?').run(role, targetId);
+      db.prepare('DELETE FROM sessions WHERE user_id = ?').run(targetId); // sign out so the change takes effect now
+      send(res, 200, { ok: true, role });
+      return;
+    }
+    if (m && action === 'password' && method === 'POST') {
+      let body;
+      try { body = await readJson(req); } catch { send(res, 400, { error: 'Invalid JSON.' }); return; }
+      const password = String(body.password || '');
+      if (password.length < 8 || password.length > 128) { send(res, 400, { error: 'Password must be 8-128 characters.' }); return; }
+      db.prepare('UPDATE users SET pass_hash = ? WHERE id = ?').run(hashPassword(password), targetId);
+      db.prepare('DELETE FROM sessions WHERE user_id = ?').run(targetId);
+      send(res, 200, { ok: true });
+      return;
+    }
+    if (m && !action && method === 'DELETE') {
+      if (targetId === user.id) { send(res, 400, { error: "You can't delete your own account." }); return; }
+      db.prepare('DELETE FROM users WHERE id = ?').run(targetId); // profiles/sessions cascade via FKs
+      send(res, 200, { ok: true });
+      return;
+    }
+    send(res, 405, { error: 'Method not allowed.' });
+    return;
+  }
   if (path.startsWith('/api/')) { send(res, 404, { error: 'Not found.' }); return; }
 
   // ------------------------------------------------ static site (gated)
